@@ -26,5 +26,32 @@
   "YUM-DEATH_INTENTION.selectionScreenPrompt": "Choose a Power card to transform.",
 
   "YUM-POWER_UNLEASH.title": "Power unleash",
-  "YUM-POWER_UNLEASH.description": "Add a [gold]Ethereal[/gold] free copy of [gold]{CardName}[/gold] to all players."
+  "YUM-POWER_UNLEASH.description": "Add a [gold]Ethereal[/gold] free copy of [gold]{CardName}[/gold] to all players.",
+
+  "YUM-CALL_FOR_DEATH.title": "Call for death",
+  "YUM-CALL_FOR_DEATH.description": "[gold]Conjure[/gold] [gold]{CardName}[/gold] in [blue]3[/blue] turns.",
+
+  "YUM-CALL_FOR_DEATH_TOKEN.title": "Conjure dark explosion",
+  "YUM-CALL_FOR_DEATH_TOKEN.description": "{IsFinalCast:cond:Creates [gold]{CardName}[/gold].|At the start of your next turn, return this to your [gold]Hand[/gold].\nCreates [gold]{CardName}[/gold] after being played [blue]{N}[/blue] times.}",
+
+  "YUM-DARK_EXPLOSION.title": "Dark explosion",
+  "YUM-DARK_EXPLOSION.description": "Apply {DoomPower:diff()} [gold]Doom[/gold]. Double all debuffs on the target.",
+
+  "YUM-SONG_OF_SORROW.title": "Song of sorrow",
+  "YUM-SONG_OF_SORROW.description": "[gold]Conjure[/gold] [gold]{CardName}[/gold] in [blue]2[/blue] turns.",
+
+  "YUM-SONG_OF_SORROW_TOKEN.title": "Conjure summoning song",
+  "YUM-SONG_OF_SORROW_TOKEN.description": "{IsFinalCast:cond:Creates [gold]{CardName}[/gold].|At the start of your next turn, return this to your [gold]Hand[/gold].\nCreates [gold]{CardName}[/gold] after being played [blue]{N}[/blue] times.}",
+
+  "YUM-SUMMONING_SONG.title": "Summoning song",
+  "YUM-SUMMONING_SONG.description": "[gold]Summon[/gold] {Summon:diff()}.\n[gold]Osty[/gold] heals {Heal:diff()} HP.",
+
+  "YUM-BONE_SHELL.title": "Bone shell",
+  "YUM-BONE_SHELL.description": "[gold]Conjure[/gold] [gold]{CardName}[/gold] in [blue]2[/blue] turns.",
+
+  "YUM-BONE_SHELL_TOKEN.title": "Conjure marrow guard",
+  "YUM-BONE_SHELL_TOKEN.description": "{IsFinalCast:cond:Creates [gold]{CardName}[/gold].|At the start of your next turn, return this to your [gold]Hand[/gold].\nCreates [gold]{CardName}[/gold] after being played [blue]{N}[/blue] times.}",
+
+  "YUM-MARROW_GUARD.title": "Marrow guard",
+  "YUM-MARROW_GUARD.description": "Give [gold]Osty[/gold] {Amount:diff()} [gold]Bone shell[/gold]."
 }

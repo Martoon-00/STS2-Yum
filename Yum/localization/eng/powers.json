@@ -22,5 +22,9 @@
 
   "YUM-HEAVY_WOUNDS_DEBUFF_POWER.title": "Heavy wounds",
   "YUM-HEAVY_WOUNDS_DEBUFF_POWER.description": "Takes more damage from attacks for 2 turns.",
-  "YUM-HEAVY_WOUNDS_DEBUFF_POWER.smartDescription": "Takes [blue]{DamageIncrease}%[/blue] more damage from attacks for [blue]{Amount}[/blue] more {Amount:plural:turn|turns}."
+  "YUM-HEAVY_WOUNDS_DEBUFF_POWER.smartDescription": "Takes [blue]{DamageIncrease}%[/blue] more damage from attacks for [blue]{Amount}[/blue] more {Amount:plural:turn|turns}.",
+
+  "YUM-BONE_SHELL_POWER.title": "Bone shell",
+  "YUM-BONE_SHELL_POWER.description": "Prevents the next instance of HP loss, then applies same amount of [gold]Doom[/gold] as damage blocked back to the attacker.",
+  "YUM-BONE_SHELL_POWER.smartDescription": "Prevents [blue]{Amount}[/blue] more {Amount:plural:instance|instances} of HP loss. Blocked damage is applied back to the attacker as [gold]Doom[/gold]."
 }

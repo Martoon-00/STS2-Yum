@@ -22,5 +22,9 @@
 
   "YUM-HEAVY_WOUNDS_DEBUFF_POWER.title": "Тяжёлые ранения",
   "YUM-HEAVY_WOUNDS_DEBUFF_POWER.description": "Получает больше урона от атак в течение 2 ходов.",
-  "YUM-HEAVY_WOUNDS_DEBUFF_POWER.smartDescription": "Получает на [blue]{DamageIncrease}%[/blue] больше урона от атак ещё [blue]{Amount}[/blue] {Amount:plural(ru):ход|хода|ходов}."
+  "YUM-HEAVY_WOUNDS_DEBUFF_POWER.smartDescription": "Получает на [blue]{DamageIncrease}%[/blue] больше урона от атак ещё [blue]{Amount}[/blue] {Amount:plural(ru):ход|хода|ходов}.",
+
+  "YUM-BONE_SHELL_POWER.title": "Костяной панцирь",
+  "YUM-BONE_SHELL_POWER.description": "Предотвращает следующую потерю ОЗ, затем накладывает на атакующего [gold]Злой рок[/gold] по числу заблокированного урона.",
+  "YUM-BONE_SHELL_POWER.smartDescription": "Предотвращает ещё [blue]{Amount}[/blue] {Amount:plural(ru):потерю|потери|потерь} ОЗ. Накладывает на атакующего [gold]Злой рок[/gold] по числу заблокированного урона."
 }

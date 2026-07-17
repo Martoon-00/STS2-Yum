@@ -7,3 +7,31 @@ Reading (not writing) is pre-authorized, without asking first, across:
 - `~/.nuget/packages` (NuGet cache, incl. `alchyr.sts2.baselib`/`alchyr.sts2.modanalyzers`)
 
 Writes should still stay scoped to `mod1` unless explicitly asked otherwise.
+
+# Card portrait image size
+
+Card portraits should use a **25:19 aspect ratio** (width:height), e.g. 1000x760,
+500x380, 1438x1093 — all equivalent. This ratio comes from the base game's native
+card portraits (`../spire-codex`, `card_portraits/*/*.png`, predominantly 1000x760)
+and holds in `../STS2-Buu` too (500x380, exactly half-scale). Raw pixel dimensions
+differ between those two repos and within `mod1` itself (existing files here range
+from ~100px to ~1440px wide) — don't treat any single file's size in `mod1` as the
+mandated standard, only the aspect ratio is the actual convention. When resizing/
+generating art, preserve 25:19; picking an absolute resolution within that ratio is
+a free choice unless told otherwise.
+
+# Power icon image size
+
+Power icons (`Yum/images/powers/*.png`) should be **square (1:1 aspect ratio)**,
+i.e. quadratish — not the 25:19 card-portrait ratio. Existing files range widely in
+raw resolution (160x160, 256x256, 509x509, 1024x1024) — only the square aspect ratio
+is the actual convention, any absolute size within that is a free choice unless told
+otherwise.
+
+# Card localization
+
+Whenever card code is added or edited (e.g. `YumCode/Cards/*.cs`), also update the
+matching entries in localization for both languages: `Yum/localization/eng/cards.json`
+and `Yum/localization/rus/cards.json` (and `static_hover_tips.json`/`powers.json` if the
+change introduces or alters a keyword/tooltip/power). Keep both language files in sync —
+don't update `eng` alone.

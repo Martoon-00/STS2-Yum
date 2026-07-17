@@ -26,5 +26,32 @@
   "YUM-DEATH_INTENTION.selectionScreenPrompt": "Выберите карту Силы для истощения.",
 
   "YUM-POWER_UNLEASH.title": "Высвобождение силы",
-  "YUM-POWER_UNLEASH.description": "Добавляет [gold]Эфирную[/gold] бесплатную копию карты [gold]{CardName}[/gold] всем игрокам."
+  "YUM-POWER_UNLEASH.description": "Добавляет [gold]Эфирную[/gold] бесплатную копию карты [gold]{CardName}[/gold] всем игрокам.",
+
+  "YUM-CALL_FOR_DEATH.title": "Зов смерти",
+  "YUM-CALL_FOR_DEATH.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]3[/blue] хода.",
+
+  "YUM-CALL_FOR_DEATH_TOKEN.title": "Изваять Тёмный взрыв",
+  "YUM-CALL_FOR_DEATH_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
+
+  "YUM-DARK_EXPLOSION.title": "Тёмный взрыв",
+  "YUM-DARK_EXPLOSION.description": "Накладывает {DoomPower:diff()} [gold]злого рока[/gold]. Удваивает все негативные эффекты на цели.",
+
+  "YUM-SONG_OF_SORROW.title": "Песнь скорби",
+  "YUM-SONG_OF_SORROW.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]2[/blue] хода.",
+
+  "YUM-SONG_OF_SORROW_TOKEN.title": "Изваять Песнь призыва",
+  "YUM-SONG_OF_SORROW_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
+
+  "YUM-SUMMONING_SONG.title": "Песнь призыва",
+  "YUM-SUMMONING_SONG.description": "[gold]Призывает[/gold] {Summon:diff()}.\n[gold]Костя[/gold] восполняет {Heal:diff()} ОЗ.",
+
+  "YUM-BONE_SHELL.title": "Костяной панцирь",
+  "YUM-BONE_SHELL.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]2[/blue] хода.",
+
+  "YUM-BONE_SHELL_TOKEN.title": "Изваять Костяную защиту",
+  "YUM-BONE_SHELL_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
+
+  "YUM-MARROW_GUARD.title": "Костяная защита",
+  "YUM-MARROW_GUARD.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]Костяной панцирь[/gold]."
 }
