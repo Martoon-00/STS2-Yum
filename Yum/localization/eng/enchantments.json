@@ -1,0 +1,5 @@
+{
+  "YUM-HOLY_HAND_GRENADE.title": "Holy hand grenade",
+  "YUM-HOLY_HAND_GRENADE.description": "Becomes [gold]Ethereal[/gold]. When exhausted, deals [blue]half[/blue] of this card's damage to all allies and [blue]3x[/blue] its damage to all enemies.",
+  "YUM-HOLY_HAND_GRENADE.extraCardText": "When exhausted, deals [blue]{AllyDamage}[/blue] damage to all allies and [blue]{EnemyDamage}[/blue] damage to all enemies."
+}

@@ -1,0 +1,5 @@
+{
+  "YUM-HOLY_HAND_GRENADE.title": "Святая ручная граната",
+  "YUM-HOLY_HAND_GRENADE.description": "Становится [gold]Эфирной[/gold]. При истощении наносит [blue]половину[/blue] урона этой карты всем союзникам и [blue]тройной[/blue] урон всем врагам.",
+  "YUM-HOLY_HAND_GRENADE.extraCardText": "Когда сжигается, наносит [blue]{AllyDamage}[/blue] урона всем союзникам и [blue]{EnemyDamage}[/blue] урона всем врагам."
+}

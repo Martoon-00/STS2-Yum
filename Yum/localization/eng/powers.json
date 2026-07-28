@@ -26,5 +26,9 @@
 
   "YUM-BONE_SHELL_POWER.title": "Bone shell",
   "YUM-BONE_SHELL_POWER.description": "Prevents the next instance of HP loss, then applies same amount of [gold]Doom[/gold] as damage blocked back to the attacker.",
-  "YUM-BONE_SHELL_POWER.smartDescription": "Prevents [blue]{Amount}[/blue] more {Amount:plural:instance|instances} of HP loss. Blocked damage is applied back to the attacker as [gold]Doom[/gold]."
+  "YUM-BONE_SHELL_POWER.smartDescription": "Prevents [blue]{Amount}[/blue] more {Amount:plural:instance|instances} of HP loss. Blocked damage is applied back to the attacker as [gold]Doom[/gold].",
+
+  "YUM-EXPLOSIVE_BLADES_POWER.title": "Explosive blades",
+  "YUM-EXPLOSIVE_BLADES_POWER.description": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple].",
+  "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple]."
 }

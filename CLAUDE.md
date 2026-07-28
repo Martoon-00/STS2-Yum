@@ -20,6 +20,12 @@ mandated standard, only the aspect ratio is the actual convention. When resizing
 generating art, preserve 25:19; picking an absolute resolution within that ratio is
 a free choice unless told otherwise.
 
+If an *existing* portrait needs correcting to fit 25:19 (i.e. it's an already-supplied
+image, not one being newly generated), don't just pick a strategy and crop it — ask
+the user first how they want it corrected (crop vs. pad/letterbox vs. re-generate,
+etc.), and if cropping, which side(s) to crop from or whether to crop centered.
+Cropping unilaterally risks cutting off the part of the art that matters.
+
 # Power icon image size
 
 Power icons (`Yum/images/powers/*.png`) should be **square (1:1 aspect ratio)**,

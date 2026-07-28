@@ -53,5 +53,11 @@
   "YUM-BONE_SHELL_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
 
   "YUM-MARROW_GUARD.title": "Костяная защита",
-  "YUM-MARROW_GUARD.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]Костяной панцирь[/gold]."
+  "YUM-MARROW_GUARD.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]Костяной панцирь[/gold].",
+
+  "YUM-NYAN.title": "Ня",
+  "YUM-NYAN.description": "Да будет радуга.",
+
+  "YUM-THE_GOAT.title": "Превосходнейшая карта",
+  "YUM-THE_GOAT.description": "Потрясите Шпиль своей мощью.\nУдаляется из [gold]колоды[/gold] после {Combats:diff()} {Combats:plural(ru):боя|боев|боев}."
 }

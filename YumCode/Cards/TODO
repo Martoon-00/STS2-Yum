@@ -1,13 +1,5 @@
 * Necrobinder: Necrofication, sets ally's HP at 1(10), adds a buff that makes it invulnerable, lasts 5 turns. Innate, retains. 1 cost, requires 2 max energy to sustain effect.
   Sustain ("Поддерживание" in russian) is a new keyword, decreases max energy by certain number until effect wears off naturally or target creature dies.
   Health bar of the target turns entirely cyan, overriding any other colored segments. See how Buffer is implemented. Power of invulnerability should decrement at the start of next turn, not at the end of the current turn, similarly to Intangible buff.
-* Necrobinder: uncommon 0 cost. when you play an ethereal card, apply 20 doom to random enemy. When an ethereal card exhausts, get stunned 
-* Silent: Hunt down, rare 0 cost - if an enemy has 10 (7) weakness, kill it (twice)
-
-* Nyan cat: colorless 1 cost. Behaves differently for each character:
-  * Defect: same as Rainbow
-  * Necrobinder: same as Eternal Friendship, but without -1 strength
-  * Ironclad: same as Feel no pain
-  * Silent: same as Quasar
-  * Regent: same as Well laid plans
-  * Otherwise: apply 3 regen
+* Silent: Hunt down, rare 0 cost - if enemy's HP is not greater than 14x (20x) its weakness stacks, kill it (twice). Should glow yellow if such enemy exists.
+* Silent: Fever, uncommon 0 cost - apply poison equal to x3 (x4) weakness stacks.

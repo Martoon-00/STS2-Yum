@@ -26,5 +26,9 @@
 
   "YUM-BONE_SHELL_POWER.title": "Костяной панцирь",
   "YUM-BONE_SHELL_POWER.description": "Предотвращает следующую потерю ОЗ, затем накладывает на атакующего [gold]Злой рок[/gold] по числу заблокированного урона.",
-  "YUM-BONE_SHELL_POWER.smartDescription": "Предотвращает ещё [blue]{Amount}[/blue] {Amount:plural(ru):потерю|потери|потерь} ОЗ. Накладывает на атакующего [gold]Злой рок[/gold] по числу заблокированного урона."
+  "YUM-BONE_SHELL_POWER.smartDescription": "Предотвращает ещё [blue]{Amount}[/blue] {Amount:plural(ru):потерю|потери|потерь} ОЗ. Накладывает на атакующего [gold]Злой рок[/gold] по числу заблокированного урона.",
+
+  "YUM-EXPLOSIVE_BLADES_POWER.title": "Взрывные клинки",
+  "YUM-EXPLOSIVE_BLADES_POWER.description": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold].",
+  "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold]."
 }
