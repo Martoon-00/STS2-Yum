@@ -8,8 +8,12 @@
   "YUM-DEMON_BLOOD_POWER.smartDescription": "Нанасение урона по врагу даёт [blue]{Amount}[/blue] силы.",
 
   "YUM-NECROFICATION_POWER.title": "Некрофицирован",
-  "YUM-NECROFICATION_POWER.description": "Временно невосприимчив ко всем источникам потери ОЗ. Затем умирает.",
+  "YUM-NECROFICATION_POWER.description": "Невосприимчив ко всем источникам потери ОЗ в течение [blue]2[/blue] ходов. Затем умирает.",
   "YUM-NECROFICATION_POWER.smartDescription": "Невосприимчив к потере ОЗ ещё [blue]{Amount}[/blue] {Amount:plural(ru):ход|хода|ходов}, затем умирает.",
+
+  "YUM-OSTY_REINFORCEMENTS_POWER.title": "Подкрепление",
+  "YUM-OSTY_REINFORCEMENTS_POWER.description": "Когда этот союзник поражает врага, [gold]Костя[/gold] также атакует его, нанося урон, равный своему текущему ОЗ. Действует до конца хода.",
+  "YUM-OSTY_REINFORCEMENTS_POWER.smartDescription": "Когда этот союзник поражает врага, [gold]Костя[/gold] также атакует его{Amount:plural(ru):| [blue]{}[/blue] раза| [blue]{}[/blue] раз}, нанося урон, равный своему текущему ОЗ. Действует до конца хода.",
 
   "YUM-PUNISHING_HAND_POWER.title": "Карающая длань",
   "YUM-PUNISHING_HAND_POWER.description": "[gold]Клинок монарха[/gold] разыгрывается если в конце хода находится на верху стопки добора.",
@@ -30,5 +34,7 @@
 
   "YUM-EXPLOSIVE_BLADES_POWER.title": "Взрывные клинки",
   "YUM-EXPLOSIVE_BLADES_POWER.description": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold].",
-  "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold]."
+  "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold].",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

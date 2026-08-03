@@ -1,4 +1,6 @@
 {
   "CONJURE.title": "Conjure",
-  "CONJURE.description": "Create the card after playing an [gold]Ethereal[/gold] card costing {energyPrefix:energyIcons(1)} every turn."
+  "CONJURE.description": "Create the card after playing an [gold]Ethereal[/gold] card costing {energyPrefix:energyIcons(1)} every turn.",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

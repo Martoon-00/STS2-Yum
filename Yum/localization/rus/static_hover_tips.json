@@ -1,4 +1,6 @@
 {
   "CONJURE.title": "Изваяние",
-  "CONJURE.description": "Создайте карту через разыгрывание [gold]Эфирной[/gold] карты стоимостью {energyPrefix:energyIcons(1)} каждый ход."
+  "CONJURE.description": "Создайте карту через разыгрывание [gold]Эфирной[/gold] карты стоимостью {energyPrefix:energyIcons(1)} каждый ход.",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

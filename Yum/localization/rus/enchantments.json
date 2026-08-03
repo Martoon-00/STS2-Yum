@@ -1,5 +1,15 @@
 {
   "YUM-HOLY_HAND_GRENADE.title": "Святая ручная граната",
   "YUM-HOLY_HAND_GRENADE.description": "Становится [gold]Эфирной[/gold]. При истощении наносит [blue]половину[/blue] урона этой карты всем союзникам и [blue]тройной[/blue] урон всем врагам.",
-  "YUM-HOLY_HAND_GRENADE.extraCardText": "Когда сжигается, наносит [blue]{AllyDamage}[/blue] урона всем союзникам и [blue]{EnemyDamage}[/blue] урона всем врагам."
+  "YUM-HOLY_HAND_GRENADE.extraCardText": "Когда сжигается, наносит [blue]{AllyDamage}[/blue] урона всем союзникам и [blue]{EnemyDamage}[/blue] урона всем врагам.",
+
+  "YUM-SUSTAIN_NECRO_SOULS.title": "Жатва душ",
+  "YUM-SUSTAIN_NECRO_SOULS.description": "Кладёт [blue]{Amount}[/blue] {Amount:plural(ru):карту|карты|карт} [gold]Душа[/gold] в стопку добора некрофицированного игрока.",
+  "YUM-SUSTAIN_NECRO_SOULS.extraCardText": "Также кладёт [blue]{Amount}[/blue] {Amount:plural(ru):карту|карты|карт} [gold]Душа[/gold] в стопку добора некрофицированного игрока.",
+
+  "YUM-SUSTAIN_NECRO_OSTY.title": "Буйство Кости",
+  "YUM-SUSTAIN_NECRO_OSTY.description": "[gold]Призывает[/gold] [blue]{Amount}[/blue]. Накладывает на некрофицированного игрока [gold]Подкрепление[/gold].",
+  "YUM-SUSTAIN_NECRO_OSTY.extraCardText": "Также [gold]призывает[/gold] [blue]{Amount}[/blue]. Накладывает на некрофицированного игрока [gold]Подкрепление[/gold].",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

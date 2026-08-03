@@ -8,8 +8,12 @@
   "YUM-DEMON_BLOOD_POWER.smartDescription": "Damaging an enemy gives [blue]{Amount}[/blue] strength.",
 
   "YUM-NECROFICATION_POWER.title": "Necroficated",
-  "YUM-NECROFICATION_POWER.description": "Temporarily immune to any source of HP loss. Then dies.",
+  "YUM-NECROFICATION_POWER.description": "Immune to any source of HP loss for [blue]2[/blue] turns. Then dies.",
   "YUM-NECROFICATION_POWER.smartDescription": "Immune to HP loss for [blue]{Amount}[/blue] {Amount:plural:turn|turns}, then dies.",
+
+  "YUM-OSTY_REINFORCEMENTS_POWER.title": "Reinforcements",
+  "YUM-OSTY_REINFORCEMENTS_POWER.description": "Whenever this ally hits an enemy, [gold]Osty[/gold] also attacks it, dealing damage equal to its own current HP. Lasts until the end of the turn.",
+  "YUM-OSTY_REINFORCEMENTS_POWER.smartDescription": "Whenever this ally hits an enemy, [gold]Osty[/gold] also attacks it{Amount:plural:| [blue]{}[/blue] times}, dealing damage equal to its own current HP. Lasts until the end of the turn.",
 
   "YUM-PUNISHING_HAND_POWER.title": "Punishing hand",
   "YUM-PUNISHING_HAND_POWER.description": "At the end of your turn, if [gold]Sovereign Blade[/gold] is on top of your draw pile, play it automatically.",
@@ -30,5 +34,7 @@
 
   "YUM-EXPLOSIVE_BLADES_POWER.title": "Explosive blades",
   "YUM-EXPLOSIVE_BLADES_POWER.description": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple].",
-  "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple]."
+  "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple].",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

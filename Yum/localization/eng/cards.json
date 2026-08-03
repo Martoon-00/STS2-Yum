@@ -28,6 +28,15 @@
   "YUM-POWER_UNLEASH.title": "Power unleash",
   "YUM-POWER_UNLEASH.description": "Add a [gold]Ethereal[/gold] free copy of [gold]{CardName}[/gold] to all players.",
 
+  "YUM-NECROFICATION.title": "Necrofication",
+  "YUM-NECROFICATION.description": "[gold]Necrofy[/gold] another player with his consent. Add {SustainCount:diff()} [gold]{CardName}[/gold] cards with various effects.",
+
+  "YUM-ACCEPT_NECRO.title": "Accept necrofication",
+  "YUM-ACCEPT_NECRO.description": "Lose ALL HP. Gain invulnerability for as long as the caster can sustain it.",
+
+  "YUM-SUSTAIN_NECRO.title": "Sustain",
+  "YUM-SUSTAIN_NECRO.description": "Extend [gold]Necroficated[/gold]{HasTargets:cond: on [gold]{TargetsName}[/gold]|} by [blue]1[/blue] turn.",
+
   "YUM-CALL_FOR_DEATH.title": "Call for death",
   "YUM-CALL_FOR_DEATH.description": "[gold]Conjure[/gold] [gold]{CardName}[/gold] in [blue]3[/blue] turns.",
 
@@ -59,5 +68,7 @@
   "YUM-NYAN.description": "Invoke the rainbow.",
 
   "YUM-THE_GOAT.title": "GOAT of All Time",
-  "YUM-THE_GOAT.description": "Shatter the Spire with your power.\nRemoved from your [gold]Deck[/gold] after {Combats:diff()} {Combats:plural:combat|combats}."
+  "YUM-THE_GOAT.description": "Shatter the Spire with your power.\nRemoved from your [gold]Deck[/gold] after {Combats:diff()} {Combats:plural:combat|combats}.",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

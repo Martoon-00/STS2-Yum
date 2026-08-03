@@ -1,5 +1,15 @@
 {
   "YUM-HOLY_HAND_GRENADE.title": "Holy hand grenade",
   "YUM-HOLY_HAND_GRENADE.description": "Becomes [gold]Ethereal[/gold]. When exhausted, deals [blue]half[/blue] of this card's damage to all allies and [blue]3x[/blue] its damage to all enemies.",
-  "YUM-HOLY_HAND_GRENADE.extraCardText": "When exhausted, deals [blue]{AllyDamage}[/blue] damage to all allies and [blue]{EnemyDamage}[/blue] damage to all enemies."
+  "YUM-HOLY_HAND_GRENADE.extraCardText": "When exhausted, deals [blue]{AllyDamage}[/blue] damage to all allies and [blue]{EnemyDamage}[/blue] damage to all enemies.",
+
+  "YUM-SUSTAIN_NECRO_SOULS.title": "Soul harvest",
+  "YUM-SUSTAIN_NECRO_SOULS.description": "Puts [blue]{Amount}[/blue] [gold]Soul[/gold] {Amount:plural:card|cards} into the necroficated player's draw pile.",
+  "YUM-SUSTAIN_NECRO_SOULS.extraCardText": "Also puts [blue]{Amount}[/blue] [gold]Soul[/gold] {Amount:plural:card|cards} into the necroficated player's draw pile.",
+
+  "YUM-SUSTAIN_NECRO_OSTY.title": "Osty's rampage",
+  "YUM-SUSTAIN_NECRO_OSTY.description": "[gold]Summon[/gold] [blue]{Amount}[/blue]. Give the necroficated player [gold]Reinforcements[/gold].",
+  "YUM-SUSTAIN_NECRO_OSTY.extraCardText": "Also [gold]Summons[/gold] [blue]{Amount}[/blue]. Give the necroficated player [gold]Reinforcements[/gold].",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

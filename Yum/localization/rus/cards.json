@@ -28,6 +28,15 @@
   "YUM-POWER_UNLEASH.title": "Высвобождение силы",
   "YUM-POWER_UNLEASH.description": "Добавляет [gold]Эфирную[/gold] бесплатную копию карты [gold]{CardName}[/gold] всем игрокам.",
 
+  "YUM-NECROFICATION.title": "Некрофикация",
+  "YUM-NECROFICATION.description": "[gold]Некрофицирует[/gold] другого игрока с его согласия. Добавляет {SustainCount:diff()} карты [gold]{CardName}[/gold] с разными эффектами.",
+
+  "YUM-ACCEPT_NECRO.title": "Принять некрофикацию",
+  "YUM-ACCEPT_NECRO.description": "Потеряйте ВСЁ ОЗ. Получите неуязвимость на время пока кастер сможет её поддерживать.",
+
+  "YUM-SUSTAIN_NECRO.title": "Подпитка",
+  "YUM-SUSTAIN_NECRO.description": "Продлевает [gold]Некрофикацию[/gold]{HasTargets:cond: у [gold]{TargetsName}[/gold]|} на [blue]1[/blue] ход.",
+
   "YUM-CALL_FOR_DEATH.title": "Зов смерти",
   "YUM-CALL_FOR_DEATH.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]3[/blue] хода.",
 
@@ -59,5 +68,7 @@
   "YUM-NYAN.description": "Да будет радуга.",
 
   "YUM-THE_GOAT.title": "Превосходнейшая карта",
-  "YUM-THE_GOAT.description": "Потрясите Шпиль своей мощью.\nУдаляется из [gold]колоды[/gold] после {Combats:diff()} {Combats:plural(ru):боя|боев|боев}."
+  "YUM-THE_GOAT.description": "Потрясите Шпиль своей мощью.\nУдаляется из [gold]колоды[/gold] после {Combats:diff()} {Combats:plural(ru):боя|боев|боев}.",
+
+  "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }
