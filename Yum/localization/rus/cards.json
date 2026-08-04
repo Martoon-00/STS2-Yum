@@ -70,5 +70,11 @@
   "YUM-THE_GOAT.title": "Превосходнейшая карта",
   "YUM-THE_GOAT.description": "Потрясите Шпиль своей мощью.\nУдаляется из [gold]колоды[/gold] после {Combats:diff()} {Combats:plural(ru):боя|боев|боев}.",
 
+  "YUM-HUNT_DOWN.title": "Настигнуть",
+  "YUM-HUNT_DOWN.description": "Удваивает количество [gold]слабости[/gold] врага. Если ОЗ цели не больше, чем {Threshold:diff()}x её [gold]слабости[/gold]{IsTargeting: ({KillableHp:diff()})|}, убивает её{Twice:cond:>0? дважды|}.",
+
+  "YUM-FEVER.title": "Лихорадка",
+  "YUM-FEVER.description": "Накладывает {Multiplier:diff()} [gold]яда[/gold] за каждую [gold]слабость[/gold] на враге.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

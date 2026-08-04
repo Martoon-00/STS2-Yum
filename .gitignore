@@ -1,5 +1,6 @@
 .godot/
 bin/
+decompiled-deps/
 /android/
 .git/
 .idea/

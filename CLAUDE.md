@@ -5,6 +5,16 @@ Reading (not writing) is pre-authorized, without asking first, across:
 - `../spire-codex` (decompiled/extracted base-game source and localization — the reference for game mechanics, keyword/tooltip conventions, etc.)
 - `../STS2-Buu` (sibling mod, useful for comparing conventions)
 - `~/.nuget/packages` (NuGet cache, incl. `alchyr.sts2.baselib`/`alchyr.sts2.modanalyzers`)
+- `decompiled-deps/` (gitignored, this repo — decompiled source for third-party/SDK
+  DLLs that ship compiled-only and aren't covered by `../spire-codex`: `BaseLib`
+  (the `Alchyr.Sts2.BaseLib` mod SDK — e.g. `CustomCardModel`), `ModAnalyzers`
+  (`Alchyr.Sts2.ModAnalyzers`), and `SmartFormat`/`SmartFormat.ZString` (the
+  templating library `DynamicVar`'s `{Var:formatter:args}` description syntax is
+  built on). See `decompiled-deps/README.md` for what's there and how to regenerate/
+  extend it. Check here before reasoning about *how* a `{Var:formatter:...}` string
+  actually gets evaluated, or what a BaseLib/`CustomCardModel` helper actually does —
+  don't guess at SDK/formatter internals from usage patterns alone when the real
+  source is sitting right there.
 
 Writes should still stay scoped to `mod1` unless explicitly asked otherwise.
 
