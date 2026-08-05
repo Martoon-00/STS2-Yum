@@ -51,3 +51,17 @@ matching entries in localization for both languages: `Yum/localization/eng/cards
 and `Yum/localization/rus/cards.json` (and `static_hover_tips.json`/`powers.json` if the
 change introduces or alters a keyword/tooltip/power). Keep both language files in sync —
 don't update `eng` alone.
+
+## Quoting card-name references
+
+When a card's (or power's) description names another specific card — including a
+dynamically-generated one, e.g. what `Call for death` conjures — wrap that name in
+`«guillemets»` **inside** the `[gold]...[/gold]` tag in the **Russian** text only, e.g.
+`[gold]«Клинок монарха»[/gold]`, `[gold]«{CardName}»[/gold]`. This matches the base
+game's own convention (`../spire-codex`, e.g. `BEGONE.description` in `rus/cards.json`).
+English never gets quotes for this (`[gold]Sovereign Blade[/gold]`, no quote marks) —
+confirmed against the same base-game eng/rus pairs.
+
+Only quote genuine proper-noun names (card titles, enchantment names). Don't quote
+generic keywords/mechanics even when gold-highlighted (`руку`, `защиты`, `стопку добора`,
+`слабость`, `Костя` — a character name, not a card) — the base game never quotes those.
