@@ -1,6 +1,9 @@
 {
   "CONJURE.title": "Изваяние",
-  "CONJURE.description": "Создайте карту через разыгрывание [gold]Эфирной[/gold] карты стоимостью {energyPrefix:energyIcons(1)} каждый ход.",
+  "CONJURE.description": "Создайте карту через разыгрывание [gold]эфирной[/gold] карты стоимостью {energyPrefix:energyIcons(1)} каждый ход.",
+
+  "SUDDEN.title": "Внезапный",
+  "SUDDEN.description": "В начале боя и при каждом перемешивании колоды сброса в неё, эта карта перемещается в низ вашей [gold]стопки добора[/gold]. Пока там есть [gold]Внезапная[/gold] карта, в руке появляется [gold]Быстрый обмен[/gold], позволяющий забрать её раньше времени.",
 
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

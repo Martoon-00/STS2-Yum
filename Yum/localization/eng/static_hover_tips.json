@@ -1,6 +1,9 @@
 {
   "CONJURE.title": "Conjure",
-  "CONJURE.description": "Create the card after playing an [gold]Ethereal[/gold] card costing {energyPrefix:energyIcons(1)} every turn.",
+  "CONJURE.description": "Create the card after playing an [gold]ethereal[/gold] card costing {energyPrefix:energyIcons(1)} every turn.",
+
+  "SUDDEN.title": "Sudden",
+  "SUDDEN.description": "At the start of combat and whenever your discard pile reshuffles into it, this card moves to the bottom of your [gold]Draw Pile[/gold]. While any [gold]Sudden[/gold] card is there, [gold]Quickdraw[/gold] appears in your Hand, letting you fetch it early.",
 
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

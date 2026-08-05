@@ -16,8 +16,8 @@
   "YUM-OSTY_REINFORCEMENTS_POWER.smartDescription": "Когда этот союзник поражает врага, [gold]Костя[/gold] также атакует его{Amount:plural(ru):| [blue]{}[/blue] раза| [blue]{}[/blue] раз}, нанося урон, равный своему текущему ОЗ. Действует до конца хода.",
 
   "YUM-PUNISHING_HAND_POWER.title": "Карающая длань",
-  "YUM-PUNISHING_HAND_POWER.description": "[gold]Клинок монарха[/gold] разыгрывается если в конце хода находится на верху стопки добора.",
-  "YUM-PUNISHING_HAND_POWER.smartDescription": "[gold]Клинок монарха[/gold] разыгрывается если в конце хода находится на верху стопки добора.",
+  "YUM-PUNISHING_HAND_POWER.description": "Вы рызыгрываете [gold]Клинок монарха[/gold] в конце хода если он находится на верху стопки добора.",
+  "YUM-PUNISHING_HAND_POWER.smartDescription": "Вы разыгрываете [gold]Клинок монарха[/gold] в конце хода если он находится на верху стопки добора.",
 
   "YUM-SHARP_BLADE_POWER.title": "Острый клинок",
   "YUM-SHARP_BLADE_POWER.description": "Враги, поражённые [gold]Клинком монарха[/gold], получают больше урона от атак на 2 хода.",

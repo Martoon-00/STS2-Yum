@@ -12,7 +12,7 @@
   "YUM-THE_CALL_OF_BLOOD.description": "При каждом попадании по врагу получите 1 [gold]Силы[/gold]. Вы теряете {HpLoss:diff()} ОЗ в начале своего хода.",
 
   "YUM-PUNISHING_HAND.title": "Карающая длань",
-  "YUM-PUNISHING_HAND.description": "[gold]Закаляет[/gold] {Forge:diff()}. [gold]Клинок монарха[/gold] разыгрывается если в конце хода находится на верху [gold]стопки добора[/gold].",
+  "YUM-PUNISHING_HAND.description": "[gold]Закаляет[/gold] {Forge:diff()}. Вы разыгрываете [gold]Клинок монарха[/gold] в конце хода если он находится на верху [gold]стопки добора[/gold].",
 
   "YUM-GLIMPSE_FROM_ABOVE.title": "Взгляд свысока",
   "YUM-GLIMPSE_FROM_ABOVE.description": "Дает {Block:diff()} [gold]защиты[/gold].\nВы кладете выбранную карту из [gold]руки[/gold] наверх [gold]стопки добора[/gold].\nВы доберете [blue]1[/blue] дополнительную карту в начале следующего хода.",
@@ -22,7 +22,7 @@
   "YUM-HEAVY_WOUNDS.description": "[gold]Закаляет[/gold] {Forge:diff()}. Враги, пораженные [gold]Клинком монарха[/gold], получают на {DamageIncrease:diff()}% больше урона от атак в течение 2 ходов.",
 
   "YUM-DEATH_INTENTION.title": "Намерение смерти",
-  "YUM-DEATH_INTENTION.description": "[gold]Преобразует[/gold] выбранный Талант в карту, стоящую на 2 {energyPrefix:energyIcons(1)} больше и дающую [gold]эфирную[/gold] бесплатную копию исходной карты ВСЕМ игрокам.",
+  "YUM-DEATH_INTENTION.description": "[gold]Преобразует[/gold] выбранный Талант в карту, дающую [gold]эфирную[/gold] бесплатную копию таланта ВСЕМ игрокам, но стоящую на {energyPrefix:energyIcons(2)} больше.",
   "YUM-DEATH_INTENTION.selectionScreenPrompt": "Выберите карту Силы для истощения.",
 
   "YUM-POWER_UNLEASH.title": "Высвобождение силы",
@@ -38,7 +38,7 @@
   "YUM-SUSTAIN_NECRO.description": "Продлевает [gold]Некрофикацию[/gold]{HasTargets:cond: у [gold]{TargetsName}[/gold]|} на [blue]1[/blue] ход.",
 
   "YUM-CALL_FOR_DEATH.title": "Зов смерти",
-  "YUM-CALL_FOR_DEATH.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]3[/blue] хода.",
+  "YUM-CALL_FOR_DEATH.description": "Позволяет [gold]изваять[/gold]\n[gold]{CardName}[/gold] за [blue]3[/blue] хода.",
 
   "YUM-CALL_FOR_DEATH_TOKEN.title": "Изваять Тёмный взрыв",
   "YUM-CALL_FOR_DEATH_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
@@ -47,7 +47,7 @@
   "YUM-DARK_EXPLOSION.description": "Накладывает {DoomPower:diff()} [gold]злого рока[/gold]. Удваивает все негативные эффекты на цели.",
 
   "YUM-SONG_OF_SORROW.title": "Песнь скорби",
-  "YUM-SONG_OF_SORROW.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]2[/blue] хода.",
+  "YUM-SONG_OF_SORROW.description": "Позволяет [gold]изваять[/gold]\n[gold]{CardName}[/gold] через [blue]2[/blue] хода.",
 
   "YUM-SONG_OF_SORROW_TOKEN.title": "Изваять Песнь призыва",
   "YUM-SONG_OF_SORROW_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
@@ -56,13 +56,13 @@
   "YUM-SUMMONING_SONG.description": "[gold]Призывает[/gold] {Summon:diff()}.\n[gold]Костя[/gold] восполняет {Heal:diff()} ОЗ.",
 
   "YUM-BONE_SHELL.title": "Костяной панцирь",
-  "YUM-BONE_SHELL.description": "[gold]Изваяет[/gold] [gold]{CardName}[/gold] через [blue]2[/blue] хода.",
+  "YUM-BONE_SHELL.description": "Позволяет [gold]изваять[/gold]\n[gold]{CardName}[/gold] через [blue]2[/blue] хода.",
 
   "YUM-BONE_SHELL_TOKEN.title": "Изваять Костяную защиту",
   "YUM-BONE_SHELL_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]{CardName}[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]{CardName}[/gold] после [blue]{N}[/blue] разыгрываний.}",
 
   "YUM-MARROW_GUARD.title": "Костяная защита",
-  "YUM-MARROW_GUARD.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]Костяной панцирь[/gold].",
+  "YUM-MARROW_GUARD.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]{Amount:plural(ru):Костяной панцирь|Костяных панциря|Костяных панцирей}[/gold].",
 
   "YUM-NYAN.title": "Ня",
   "YUM-NYAN.description": "Да будет радуга.",
