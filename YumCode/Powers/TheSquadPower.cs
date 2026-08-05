@@ -22,18 +22,13 @@ public sealed class TheSquadPower : CustomPowerModel
 
     public override async Task AfterAttack(PlayerChoiceContext choiceContext, AttackCommand command)
     {
-        if (command._sourceType != AttackCommand.SourceType.Card)
+        if (command._sourceType != AttackCommand.SourceType.Card || Applier is not { IsAlive: true, Player: { } caster })
         {
             return;
         }
 
         var hits = command.Results.Aggregate(0, (acc, singleHitResult) => acc + singleHitResult.Count);
-        IEnumerable<Player> players = CombatState.Players.Where(p => p.Creature.IsAlive);
-        foreach (Player player in players)
-        {
-            await ForgeCmd.Forge(hits * Amount, player, this);
-        }
-        
+        await ForgeCmd.Forge(hits * Amount, caster, this);
     }
 
 }

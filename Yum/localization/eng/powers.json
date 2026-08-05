@@ -1,7 +1,7 @@
 {
   "YUM-THE_SQUAD_POWER.title": "Squad force",
-  "YUM-THE_SQUAD_POWER.description": "Hitting an enemy with attacks [gold]Forges[/gold] [blue]1[/blue] to all players.",
-  "YUM-THE_SQUAD_POWER.smartDescription": "Hitting an enemy with attacks[gold]Forges[/gold] [blue]{Amount}[/blue] to all players.",
+  "YUM-THE_SQUAD_POWER.description": "Hitting an enemy with attacks [gold]Forges[/gold] [blue]1[/blue] for the caster.",
+  "YUM-THE_SQUAD_POWER.smartDescription": "Hitting an enemy with attacks [gold]Forges[/gold] [blue]{Amount}[/blue] for the caster.",
 
   "YUM-DEMON_BLOOD_POWER.title": "Demonic delight",
   "YUM-DEMON_BLOOD_POWER.description": "Damaging an enemy gives [blue]1[/blue] strength.",
@@ -35,6 +35,10 @@
   "YUM-EXPLOSIVE_BLADES_POWER.title": "Explosive blades",
   "YUM-EXPLOSIVE_BLADES_POWER.description": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple].",
   "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Enchant[/gold] all existing [gold]Sovereign Blade[/gold]s with [purple]Holy hand grenade[/purple].",
+
+  "YUM-CONDESCENSION_POWER.title": "Condescension",
+  "YUM-CONDESCENSION_POWER.description": "Next turn, add [gold]Finesse[/gold] into your [gold]Hand[/gold].",
+  "YUM-CONDESCENSION_POWER.smartDescription": "Next turn, add [gold]Finesse[/gold] into your [gold]Hand[/gold].",
 
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

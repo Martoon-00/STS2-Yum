@@ -3,7 +3,7 @@
   "YUM-KILL.description": "Наносит {Damage:diff()} урона {Burn:diff()} раз.",
   
   "YUM-THE_SQUAD.title": "Дружина",
-  "YUM-THE_SQUAD.description": "Все [gold]закаляют[/gold] 1 при каждом попадании атакой по врагу.",
+  "YUM-THE_SQUAD.description": "Когда выбранный союзник попадает по врагу атакой, вы [gold]закаляете[/gold] {Forge:diff()}.",
 
   "YUM-DEMON_BLOOD.title": "Демоническая кровь",
   "YUM-DEMON_BLOOD.description": "Каждый игрок получает\n[gold]Зов крови[/gold].",
@@ -14,9 +14,9 @@
   "YUM-PUNISHING_HAND.title": "Карающая длань",
   "YUM-PUNISHING_HAND.description": "[gold]Закаляет[/gold] {Forge:diff()}. Вы разыгрываете [gold]Клинок монарха[/gold] в конце хода если он находится на верху [gold]стопки добора[/gold].",
 
-  "YUM-GLIMPSE_FROM_ABOVE.title": "Взгляд свысока",
-  "YUM-GLIMPSE_FROM_ABOVE.description": "Дает {Block:diff()} [gold]защиты[/gold].\nВы кладете выбранную карту из [gold]руки[/gold] наверх [gold]стопки добора[/gold].\nВы доберете [blue]1[/blue] дополнительную карту в начале следующего хода.",
-  "YUM-GLIMPSE_FROM_ABOVE.selectionScreenPrompt": "Выберите карту, которую хотите положить на верх стопки добора.",
+  "YUM-CONDESCENSION.title": "Взгляд свысока",
+  "YUM-CONDESCENSION.description": "Дает {Block:diff()} [gold]защиты[/gold].\nВы кладете выбранную карту из [gold]руки[/gold] наверх [gold]стопки добора[/gold].\nВ начале следующего хода добавляет [gold]Изящность[/gold] в [gold]руку[/gold].",
+  "YUM-CONDESCENSION.selectionScreenPrompt": "Выберите карту, которую хотите положить на верх стопки добора.",
 
   "YUM-HEAVY_WOUNDS.title": "Тяжёлые ранения",
   "YUM-HEAVY_WOUNDS.description": "[gold]Закаляет[/gold] {Forge:diff()}. Враги, пораженные [gold]Клинком монарха[/gold], получают на {DamageIncrease:diff()}% больше урона от атак в течение 2 ходов.",

@@ -3,7 +3,7 @@
   "YUM-KILL.description": "Deal {Damage:diff()} damage 9 times.",
   
   "YUM-THE_SQUAD.title": "The squad",
-  "YUM-THE_SQUAD.description": "Everyone [gold]Forges[/gold] 1 whenever anyone hits an enemy.",
+  "YUM-THE_SQUAD.description": "Whenever the chosen ally hits an enemy with an attack, you [gold]Forge[/gold] {Forge:diff()}.",
 
   "YUM-DEMON_BLOOD.title": "Demon blood",
   "YUM-DEMON_BLOOD.description": "Every player gains\n[gold]The call of blood[/gold].",
@@ -14,9 +14,9 @@
   "YUM-PUNISHING_HAND.title": "Punishing hand",
   "YUM-PUNISHING_HAND.description": "[gold]Forge[/gold] {Forge:diff()}. [gold]Sovereign Blade[/gold] is played if it is on top of [gold]draw pile[/gold] at the end of turn.",
 
-  "YUM-GLIMPSE_FROM_ABOVE.title": "Glimpse from above",
-  "YUM-GLIMPSE_FROM_ABOVE.description": "Gain {Block:diff()} [gold]Block[/gold].\nPut 1 card from your [gold]Hand[/gold] on top of your [gold]Draw Pile[/gold].\nAt the start of your next turn, draw [blue]1[/blue] additional card.",
-  "YUM-GLIMPSE_FROM_ABOVE.selectionScreenPrompt": "Choose a card to put on top of your Draw Pile.",
+  "YUM-CONDESCENSION.title": "Condescension",
+  "YUM-CONDESCENSION.description": "Gain {Block:diff()} [gold]Block[/gold].\nPut 1 card from your [gold]Hand[/gold] on top of your [gold]Draw Pile[/gold].\nNext turn, add [gold]Finesse[/gold] into your [gold]Hand[/gold].",
+  "YUM-CONDESCENSION.selectionScreenPrompt": "Choose a card to put on top of your Draw Pile.",
 
   "YUM-HEAVY_WOUNDS.title": "Heavy wounds",
   "YUM-HEAVY_WOUNDS.description": "[gold]Forge[/gold] {Forge:diff()}. Enemies hit by [gold]Sovereign Blade[/gold] receive {DamageIncrease:diff()}% more damage from attacks for 2 turns.",

@@ -36,5 +36,9 @@
   "YUM-EXPLOSIVE_BLADES_POWER.description": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold].",
   "YUM-EXPLOSIVE_BLADES_POWER.smartDescription": "[gold]Накладывает чары[/gold] [purple]«Святая ручная граната»[/purple] на все имеющиеся [gold]Клинки монарха[/gold].",
 
+  "YUM-CONDESCENSION_POWER.title": "Взгляд свысока",
+  "YUM-CONDESCENSION_POWER.description": "В начале следующего хода добавляет [gold]Изящность[/gold] в [gold]руку[/gold].",
+  "YUM-CONDESCENSION_POWER.smartDescription": "В начале следующего хода добавляет [gold]Изящность[/gold] в [gold]руку[/gold].",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }
