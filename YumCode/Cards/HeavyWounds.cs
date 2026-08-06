@@ -17,7 +17,7 @@ public sealed class HeavyWounds() : CustomCardModel(1, CardType.Power, CardRarit
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/heavy_wounds.png";
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
-        [HoverTipFactory.FromCard<SovereignBlade>(), HoverTipFactory.FromPower<HeavyWoundsDebuffPower>(), .. HoverTipFactory.FromForge()];
+        [HoverTipFactory.FromCard<SovereignBlade>(), .. HoverTipFactory.FromForge()];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("DamageIncrease", 30m), new ForgeVar(2)];
 

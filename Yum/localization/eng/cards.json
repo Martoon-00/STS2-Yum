@@ -55,14 +55,14 @@
   "YUM-SUMMONING_SONG.title": "Summoning song",
   "YUM-SUMMONING_SONG.description": "[gold]Summon[/gold] {Summon:diff()}.\n[gold]Osty[/gold] heals {Heal:diff()} HP.",
 
+  "YUM-BONE_PROTECTION.title": "Bone protection",
+  "YUM-BONE_PROTECTION.description": "Allows [gold]conjuring[/gold]\n[gold]{CardName}[/gold] in [blue]2[/blue] turns.",
+
+  "YUM-BONE_PROTECTION_TOKEN.title": "Conjure Bone shell",
+  "YUM-BONE_PROTECTION_TOKEN.description": "{IsFinalCast:cond:Creates [gold]{CardName}[/gold].|At the start of your next turn, return this to your [gold]Hand[/gold].\nCreates [gold]{CardName}[/gold] after being played [blue]{N}[/blue] times.}",
+
   "YUM-BONE_SHELL.title": "Bone shell",
-  "YUM-BONE_SHELL.description": "Allows [gold]conjuring[/gold]\n[gold]{CardName}[/gold] in [blue]2[/blue] turns.",
-
-  "YUM-BONE_SHELL_TOKEN.title": "Conjure Marrow guard",
-  "YUM-BONE_SHELL_TOKEN.description": "{IsFinalCast:cond:Creates [gold]{CardName}[/gold].|At the start of your next turn, return this to your [gold]Hand[/gold].\nCreates [gold]{CardName}[/gold] after being played [blue]{N}[/blue] times.}",
-
-  "YUM-MARROW_GUARD.title": "Marrow guard",
-  "YUM-MARROW_GUARD.description": "Give [gold]Osty[/gold] {Amount:diff()} [gold]{Amount:plural:Bone shell|Bone shells}[/gold].",
+  "YUM-BONE_SHELL.description": "Give [gold]Osty[/gold] {Amount:diff()} [gold]{Amount:plural:Bone shell|Bone shells}[/gold].",
 
   "YUM-NYAN.title": "Nyan",
   "YUM-NYAN.description": "Invoke the rainbow.",

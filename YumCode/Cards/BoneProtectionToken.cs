@@ -5,6 +5,6 @@ using MegaCrit.Sts2.Core.Models.CardPools;
 namespace Yum.YumCode.Cards;
 
 [Pool(typeof(TokenCardPool))]
-public sealed class BoneShellToken() : CastTokenCardModel<MarrowGuard>(2)
+public sealed class BoneProtectionToken() : CastTokenCardModel<BoneShell>(2)
 {
 }

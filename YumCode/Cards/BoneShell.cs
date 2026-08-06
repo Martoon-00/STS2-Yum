@@ -4,35 +4,33 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
-using MegaCrit.Sts2.Core.Localization;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
+using Yum.YumCode.Powers;
 
 namespace Yum.YumCode.Cards;
 
-[Pool(typeof(NecrobinderCardPool))]
-public sealed class BoneShell() : CustomCardModel(0, CardType.Skill, CardRarity.Rare, TargetType.Self)
+[Pool(typeof(TokenCardPool))]
+public sealed class BoneShell() : CustomCardModel(0, CardType.Skill, CardRarity.Token, TargetType.Self)
 {
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/bone_shell.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [ConjureKeyword.GetHoverTip(this), HoverTipFactory.FromCard<MarrowGuard>(IsUpgraded)];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
-    protected override void AddExtraArgsToDescription(LocString description)
-    {
-        string cardName = ModelDb.Card<MarrowGuard>().Title + (IsUpgraded ? "+" : "");
-        description.Add("CardName", cardName);
-    }
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new IntVar("Amount", 1)];
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<BoneShellPower>()];
+
+    protected override bool IsPlayable => Owner.IsOstyAlive;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await CreatureCmd.TriggerAnim(Owner.Creature, "Cast", Owner.Character.CastAnimDelay);
+        await PowerCmd.Apply<BoneShellPower>(choiceContext, Owner.Osty!, DynamicVars["Amount"].BaseValue, Owner.Creature, this);
+    }
 
-        if (CombatState != null)
-        {
-            BoneShellToken token = CombatState.CreateCard<BoneShellToken>(Owner);
-            token.CreateFinalCardUpgraded = IsUpgraded;
-
-            await CardPileCmd.AddGeneratedCardToCombat(token, PileType.Hand, Owner);
-        }
+    protected override void OnUpgrade()
+    {
+        DynamicVars["Amount"].UpgradeValueBy(1m);
     }
 }

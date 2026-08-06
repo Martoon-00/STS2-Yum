@@ -55,14 +55,14 @@
   "YUM-SUMMONING_SONG.title": "Песнь призыва",
   "YUM-SUMMONING_SONG.description": "[gold]Призывает[/gold] {Summon:diff()}.\n[gold]Костя[/gold] восполняет {Heal:diff()} ОЗ.",
 
+  "YUM-BONE_PROTECTION.title": "Костяная защита",
+  "YUM-BONE_PROTECTION.description": "Позволяет [gold]изваять[/gold]\n[gold]«{CardName}»[/gold] через [blue]2[/blue] хода.",
+
+  "YUM-BONE_PROTECTION_TOKEN.title": "Изваять «Костяной панцирь»",
+  "YUM-BONE_PROTECTION_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]«{CardName}»[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]«{CardName}»[/gold] после [blue]{N}[/blue] разыгрываний.}",
+
   "YUM-BONE_SHELL.title": "Костяной панцирь",
-  "YUM-BONE_SHELL.description": "Позволяет [gold]изваять[/gold]\n[gold]«{CardName}»[/gold] через [blue]2[/blue] хода.",
-
-  "YUM-BONE_SHELL_TOKEN.title": "Изваять «Костяную защиту»",
-  "YUM-BONE_SHELL_TOKEN.description": "{IsFinalCast:cond:Создаёт [gold]«{CardName}»[/gold].|Возвращается в [gold]руку[/gold] в начале следующего хода.\nСоздаёт [gold]«{CardName}»[/gold] после [blue]{N}[/blue] разыгрываний.}",
-
-  "YUM-MARROW_GUARD.title": "Костяная защита",
-  "YUM-MARROW_GUARD.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]{Amount:plural(ru):«Костяной панцирь»|«Костяных панциря»|«Костяных панцирей»}[/gold].",
+  "YUM-BONE_SHELL.description": "Накладывает на [gold]Костю[/gold] {Amount:diff()} [gold]{Amount:plural(ru):«Костяной панцирь»|«Костяных панциря»|«Костяных панцирей»}[/gold].",
 
   "YUM-NYAN.title": "Ня",
   "YUM-NYAN.description": "Да будет радуга.",

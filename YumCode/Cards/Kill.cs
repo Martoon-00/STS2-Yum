@@ -19,14 +19,19 @@ public sealed class Kill() : CustomCardModel(3, CardType.Attack, CardRarity.Rare
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/kill.png";
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Innate];
+
     public override int MaxUpgradeLevel => 6;
+
+    protected override bool IsPlayable =>
+        Owner?.Creature != null && Owner.Creature.CurrentHp > DynamicVars["SelfDamage"].IntValue;
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(99m, ValueProp.Move),
         new IntVar("Burn", 9),
         new BoolVar("WithDoom"),
-        new IntVar("SelfDamage", 30),
+        new IntVar("SelfDamage", 60),
     ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -54,7 +59,6 @@ public sealed class Kill() : CustomCardModel(3, CardType.Attack, CardRarity.Rare
         {
             DynamicVars["WithDoom"].UpgradeValueBy(1m);
         }
-        DynamicVars["SelfDamage"].UpgradeValueBy(-5m);
     }
 
     public override async Task AfterDamageGiven(PlayerChoiceContext choiceContext, Creature? dealer, DamageResult result, ValueProp props, Creature target, CardModel? cardSource)

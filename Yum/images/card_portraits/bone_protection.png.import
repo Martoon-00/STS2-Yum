@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvd74dkhqqtwl"
-path="res://.godot/imported/marrow_guard.png-4cb03296ee9ab369a4af42507bdd338a.ctex"
+path="res://.godot/imported/bone_protection.png-4cb03296ee9ab369a4af42507bdd338a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Yum/images/card_portraits/marrow_guard.png"
-dest_files=["res://.godot/imported/marrow_guard.png-4cb03296ee9ab369a4af42507bdd338a.ctex"]
+source_file="res://Yum/images/card_portraits/bone_protection.png"
+dest_files=["res://.godot/imported/bone_protection.png-4cb03296ee9ab369a4af42507bdd338a.ctex"]
 
 [params]
 

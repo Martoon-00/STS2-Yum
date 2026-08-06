@@ -43,8 +43,10 @@
     <ItemGroup>
         <Compile Remove="Yum/**" />
         <Compile Remove="shaders/**" />
+        <Compile Remove="decompiled-deps/**" />
         <EmbeddedResource Remove="Yum/**" />
         <EmbeddedResource Remove="shaders/**" />
+        <EmbeddedResource Remove="decompiled-deps/**" />
     </ItemGroup>
 
     <ItemGroup>
