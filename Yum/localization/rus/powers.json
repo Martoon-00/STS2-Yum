@@ -40,5 +40,14 @@
   "YUM-CONDESCENSION_POWER.description": "В начале следующего хода добавляет [gold]«Изящность»[/gold] в [gold]руку[/gold].",
   "YUM-CONDESCENSION_POWER.smartDescription": "В начале следующего хода добавляет [gold]«Изящность»[/gold] в [gold]руку[/gold].",
 
+  "YUM-FIRE_SHOW_POWER.title": "Фаер-шоу",
+  "YUM-FIRE_SHOW_POWER.description": "Разыграйте первую [gold]сожжённую[/gold] за ход Атаку или Навык.",
+  "YUM-FIRE_SHOW_POWER.smartDescription": "{Amount:plural(ru):Разыграйте первую [gold]сожжённую[/gold] за ход Атаку или Навык.|Разыграйте первые [blue]{}[/blue] карты из [gold]сожжённых[/gold] за ход Атак и Навыков.|Разыграйте первые [blue]{}[/blue] карт из [gold]сожжённых[/gold] за ход Атак и Навыков.}",
+
+  "YUM-KNOWLEDGE_TRANSFER_POWER.title": "Передача знаний",
+  "YUM-KNOWLEDGE_TRANSFER_POWER.description": "В начале следующего хода выберите одну из нескольких карт с верха [gold]стопки добора[/gold] другого игрока и получите её [gold]эфирную[/gold] копию.",
+  "YUM-KNOWLEDGE_TRANSFER_POWER.smartDescription": "В начале следующего хода выберите карту из [blue]{Amount}[/blue] верхних карт [gold]стопки добора[/gold] игрока [gold]{ApplierName}[/gold] и получите её [gold]эфирную[/gold] копию.",
+  "YUM-KNOWLEDGE_TRANSFER_POWER.selectionScreenPrompt": "Выберите карту, эфирную копию которой вы получите.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

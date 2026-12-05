@@ -76,5 +76,11 @@
   "YUM-FEVER.title": "Fever",
   "YUM-FEVER.description": "Apply {Multiplier:diff()} [gold]Poison[/gold] for each [gold]Weak[/gold] on the enemy.",
 
+  "YUM-FIRE_SHOW.title": "Fire show",
+  "YUM-FIRE_SHOW.description": "The first Attack or Skill [gold]Exhausted[/gold] each turn is played again.",
+
+  "YUM-KNOWLEDGE_TRANSFER.title": "Knowledge transfer",
+  "YUM-KNOWLEDGE_TRANSFER.description": "At the start of next turn, another player chooses a card from the top {Cards:diff()} cards of your [gold]Draw Pile[/gold] and gets an [gold]Ethereal[/gold] copy of it.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

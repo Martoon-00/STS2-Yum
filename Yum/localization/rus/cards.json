@@ -76,5 +76,11 @@
   "YUM-FEVER.title": "Лихорадка",
   "YUM-FEVER.description": "Накладывает {Multiplier:diff()} [gold]яда[/gold] за каждую [gold]слабость[/gold] на враге.",
 
+  "YUM-FIRE_SHOW.title": "Фаер-шоу",
+  "YUM-FIRE_SHOW.description": "Разыграйте первую [gold]сожжённую[/gold] за ход Атаку или Навык.",
+
+  "YUM-KNOWLEDGE_TRANSFER.title": "Передача знаний",
+  "YUM-KNOWLEDGE_TRANSFER.description": "В начале следующего хода другой игрок выбирает карту из {Cards:diff()} верхних карт вашей [gold]стопки добора[/gold] и получает её [gold]эфирную[/gold] копию.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

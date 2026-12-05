@@ -1,4 +1,7 @@
 {
+  "DESIGNED_BY.title": "Card Designer",
+  "DESIGNED_BY.description": "This card was designed by {Designer}.",
+
   "CONJURE.title": "Conjure",
   "CONJURE.description": "Create the card after playing an [gold]ethereal[/gold] card costing {energyPrefix:energyIcons(1)} every turn.",
 
