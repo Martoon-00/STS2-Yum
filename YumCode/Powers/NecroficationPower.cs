@@ -40,7 +40,7 @@ public sealed class NecroficationPower : CustomPowerModel
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [];  // TODO
 
     // Mirror what BufferPower does. Blocks any HP loss regardless of source, including self-inflicted.
-    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, DamagePreviewTiming timing)
     {
         if (target != Owner)
         {

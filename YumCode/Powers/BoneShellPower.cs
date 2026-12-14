@@ -27,15 +27,20 @@ public sealed class BoneShellPower : CustomPowerModel
     // Mirror what BufferPower does, but also remember who dealt the blocked hit (and how much it
     // would have hit for) so we can hit them back with that much Doom once the shell breaks
     // (Amount reaching 0 during the decrement below).
-    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, DamagePreviewTiming timing)
     {
         if (target != Owner)
         {
             return amount;
         }
 
-        _blockedDealer = dealer;
-        _blockedAmount = amount;
+        // Damage previews run this hook too; only a real hit may overwrite what the shell remembers.
+        if (timing == DamagePreviewTiming.None)
+        {
+            _blockedDealer = dealer;
+            _blockedAmount = amount;
+        }
+
         return 0m;
     }
 
