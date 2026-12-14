@@ -11,5 +11,9 @@
   "YUM-SUSTAIN_NECRO_OSTY.description": "[gold]Призывает[/gold] [blue]{Amount}[/blue]. Накладывает на некрофицированного игрока [gold]Подкрепление[/gold].",
   "YUM-SUSTAIN_NECRO_OSTY.extraCardText": "Также [gold]призывает[/gold] [blue]{Amount}[/blue]. Накладывает на некрофицированного игрока [gold]Подкрепление[/gold].",
 
+  "YUM-TAINTED.title": "Пропитанная ядом",
+  "YUM-TAINTED.description": "Эта карта наносит на [blue]{DamageReduction}[/blue] меньше урона и накладывает [blue]{Amount}[/blue] [gold]яда[/gold].",
+  "YUM-TAINTED.extraCardText": "Накладывает [blue]{Amount}[/blue] [gold]яда[/gold]{TargetType:choose(AllEnemies): на ВСЕХ врагов|}.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

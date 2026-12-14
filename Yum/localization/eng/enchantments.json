@@ -11,5 +11,9 @@
   "YUM-SUSTAIN_NECRO_OSTY.description": "[gold]Summon[/gold] [blue]{Amount}[/blue]. Give the necroficated player [gold]Reinforcements[/gold].",
   "YUM-SUSTAIN_NECRO_OSTY.extraCardText": "Also [gold]Summons[/gold] [blue]{Amount}[/blue]. Give the necroficated player [gold]Reinforcements[/gold].",
 
+  "YUM-TAINTED.title": "Tainted",
+  "YUM-TAINTED.description": "This card deals [blue]{DamageReduction}[/blue] less damage and applies [blue]{Amount}[/blue] [gold]Poison[/gold].",
+  "YUM-TAINTED.extraCardText": "Apply [blue]{Amount}[/blue] [gold]Poison[/gold]{TargetType:choose(AllEnemies): to ALL enemies|}.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

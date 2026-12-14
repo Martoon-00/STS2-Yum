@@ -82,5 +82,11 @@
   "YUM-KNOWLEDGE_TRANSFER.title": "Передача знаний",
   "YUM-KNOWLEDGE_TRANSFER.description": "В начале следующего хода другой игрок выбирает карту из {Cards:diff()} верхних карт вашей [gold]стопки добора[/gold] и получает её [gold]эфирную[/gold] копию.",
 
+  "YUM-THRUST.title": "Порыв",
+  "YUM-THRUST.description": "Каждая следующая разыгранная в этом ходу [gold]«Заточка»[/gold] наносит на {ThrustPower:diff()} урона больше.",
+
+  "YUM-TAINT.title": "Пропитать",
+  "YUM-TAINT.description": "Зачаровывает все [gold]«Заточки»[/gold] в [gold]руке[/gold] на {PoisonPower:diff()} [gold]яда[/gold].",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

@@ -49,5 +49,9 @@
   "YUM-KNOWLEDGE_TRANSFER_POWER.smartDescription": "At the start of next turn, choose a card from the top [blue]{Amount}[/blue] cards of [gold]{ApplierName}[/gold]'s [gold]Draw Pile[/gold] and get an [gold]Ethereal[/gold] copy of it.",
   "YUM-KNOWLEDGE_TRANSFER_POWER.selectionScreenPrompt": "Choose a card to get an Ethereal copy of.",
 
+  "YUM-THRUST_POWER.title": "Thrust",
+  "YUM-THRUST_POWER.description": "Each subsequent [gold]Shiv[/gold] played this turn deals more damage.",
+  "YUM-THRUST_POWER.smartDescription": "Each subsequent [gold]Shiv[/gold] played this turn deals [blue]{Amount}[/blue] more damage.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }
