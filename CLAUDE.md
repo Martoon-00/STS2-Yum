@@ -44,6 +44,58 @@ raw resolution (160x160, 256x256, 509x509, 1024x1024) — only the square aspect
 is the actual convention, any absolute size within that is a free choice unless told
 otherwise.
 
+# Art style for generated images
+
+New card portraits and power icons should blend in with the base game's art. When writing
+image-generation prompts, cover every row below:
+
+| Vector | Card portraits | Power icons |
+|---|---|---|
+| Medium | Bold black ink outlines, flat cel shading with hard edges | Flat icon |
+| Detail | Moderate: angular patches of color, no fine texture | Minimal: one object, 2-4 colors |
+| Outline | Thin glowing outline on the focal object only | Uniform thick dark outline |
+| Composition | One large subject, often cropped, on a diagonal | Centered, fills ~90% of the canvas |
+| Background | A few large, flat, angular areas in 2-3 shades of one hue, no scenery | Transparent |
+| Lighting | Strong contrast, one glowing accent | One simple highlight |
+| Palette | One saturated background hue plus a contrasting accent | Bright, flat |
+| Mood | Serious, dramatic | One colorful object, no face unless requested |
+| Anatomy | Simplified angular shapes, correct limb and finger counts | - |
+| Format | PNG, 25:19, 1000x760 | PNG, 1:1, 256x256 |
+| Exclusions | Text, symbols, frame, panels, watermark | Same |
+
+Wording that image generators misread:
+- Describe characters by appearance, not by name ("the Silent", "the Regent").
+- Ask for a "full-bleed illustration of a single scene", not a "card illustration" (draws a
+  card frame) or "comic book art" (draws panels and speech bubbles).
+- Avoid vague style words such as "absurd", "stylized anatomy", "shards" or "sticker".
+
+## Writing the prompt
+
+- Offer about 5 theme alternatives for the card first, and write the prompt once one is picked.
+- Give the size explicitly: "aspect ratio 25:19 (very close to 4:3), ideally exactly
+  1000x760 pixels".
+- Use concrete, literal wording. Say what the picture contains, and end with what it must not
+  contain.
+- For power icons, ask for a transparent background. If the generator paints a fake
+  checkerboard, ask for a flat magenta background and remove it afterwards.
+
+## Reference images
+
+- Pick 1-2 base-game portraits from
+  `../spire-codex/extraction/raw/images/packed/card_portraits/`: usually one for the
+  character and one for the effect or style. Look at them before recommending them.
+- In the prompt, call them "Image 1" and "Image 2", say what to take from each, and say not to
+  copy their poses, compositions or backgrounds.
+- They have to be attached to the chat: a link in the prompt may be silently ignored. The same
+  portraits are public at `https://cdn.spire-codex.com/cards/<card_name>.png`.
+- Copy them into a new folder in the temp directory (not `~/Downloads`), with names numbered
+  in attachment order, and open that folder in the file manager.
+
+## Presenting the prompt
+
+Make the prompt stand out from the commentary: its own heading, horizontal rules around it, and
+the whole text in a single code block. Keep notes short and outside the block.
+
 # Card localization
 
 Whenever card code is added or edited (e.g. `YumCode/Cards/*.cs`), also update the
@@ -51,6 +103,13 @@ matching entries in localization for both languages: `Yum/localization/eng/cards
 and `Yum/localization/rus/cards.json` (and `static_hover_tips.json`/`powers.json` if the
 change introduces or alters a keyword/tooltip/power). Keep both language files in sync —
 don't update `eng` alone.
+
+## Wording descriptions
+
+Before writing or changing any description, look up base-game cards with similar effects
+in both `../spire-codex/extraction/raw/localization/eng/cards.json` and `.../rus/cards.json`
+(and `powers.json` etc. for powers), and reuse their phrasing, formatters and line breaks.
+Check new titles there too, so they don't duplicate a base-game card or power name.
 
 ## Quoting card-name references
 
