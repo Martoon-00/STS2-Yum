@@ -26,7 +26,7 @@ public sealed class Necrofication() : CustomCardModel(1, CardType.Skill, CardRar
     protected override IEnumerable<DynamicVar> CanonicalVars => [new IntVar("SustainCount", 3)];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
-        [HoverTipFactory.FromPower<NecroficationPower>(), HoverTipFactory.FromCard<SustainNecro>()];
+        [DesignCredit.Martoon, HoverTipFactory.FromPower<NecroficationPower>(), HoverTipFactory.FromCard<SustainNecro>()];
 
     protected override void AddExtraArgsToDescription(LocString description)
     {

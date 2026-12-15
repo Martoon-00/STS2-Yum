@@ -11,13 +11,19 @@ namespace Yum.YumCode.Cards;
 // position is consistent across cards.
 public static class DesignCredit
 {
+    public static IHoverTip Martoon { get; } = For("Martoon");
     public static IHoverTip Gardoomalion { get; } = For("Gardoomalion");
     public static IHoverTip Toster { get; } = For("07.Toster");
+
+    // Cached like the credits themselves, so it keeps matching their title if the language changes mid-session.
+    public static string Title { get; } = TitleLoc.GetFormattedText();
+
+    private static LocString TitleLoc => new("static_hover_tips", "DESIGNED_BY.title");
 
     private static IHoverTip For(string designerName)
     {
         LocString description = new("static_hover_tips", "DESIGNED_BY.description");
         description.Add("Designer", designerName);
-        return new HoverTip(new LocString("static_hover_tips", "DESIGNED_BY.title"), description);
+        return new HoverTip(TitleLoc, description);
     }
 }

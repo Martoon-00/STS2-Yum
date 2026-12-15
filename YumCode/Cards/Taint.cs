@@ -26,6 +26,7 @@ public sealed class Taint() : CustomCardModel(0, CardType.Skill, CardRarity.Comm
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
+        DesignCredit.Martoon,
         HoverTipFactory.FromCard<Shiv>(),
         ..HoverTipFactory.FromEnchantment<Tainted>(DynamicVars.Poison.IntValue)
     ];

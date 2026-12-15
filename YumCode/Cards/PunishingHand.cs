@@ -15,7 +15,7 @@ public sealed class PunishingHand() : CustomCardModel(2, CardType.Power, CardRar
 {
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/punishing_hand.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromForge();
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, ..HoverTipFactory.FromForge()];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new ForgeVar(5)];
 

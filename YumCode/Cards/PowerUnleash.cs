@@ -30,7 +30,7 @@ public sealed class PowerUnleash() : CustomCardModel(1, CardType.Skill, CardRari
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => SelectedCard == null ? [] : [HoverTipFactory.FromCard(SelectedCard)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => SelectedCard == null ? [DesignCredit.Martoon] : [DesignCredit.Martoon, HoverTipFactory.FromCard(SelectedCard)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

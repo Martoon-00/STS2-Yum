@@ -20,7 +20,7 @@ public sealed class SummoningSong() : CustomCardModel(0, CardType.Skill, CardRar
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new SummonVar(8m), new HealVar(2m)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.Static(StaticHoverTip.SummonDynamic, DynamicVars.Summon)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.Static(StaticHoverTip.SummonDynamic, DynamicVars.Summon)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

@@ -1,3 +1,4 @@
+using MegaCrit.Sts2.Core.HoverTips;
 using System.Linq;
 using BaseLib.Abstracts;
 using BaseLib.Utils;
@@ -27,6 +28,8 @@ public sealed class TheGoat() : CustomCardModel(0, CardType.Skill, CardRarity.Un
     private int _combatsSeen;
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/the_goat.png";
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon];
 
     public override int MaxUpgradeLevel => 0;
 

@@ -29,7 +29,7 @@ public sealed class HuntDown() : CustomCardModel(0, CardType.Skill, CardRarity.R
             (card, target) => target == null ? 0m : card.DynamicVars["Threshold"].IntValue * target.GetPowerAmount<WeakPower>() * 2),
     ];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<WeakPower>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromPower<WeakPower>()];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

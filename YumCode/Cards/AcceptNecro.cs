@@ -20,7 +20,7 @@ public sealed class AcceptNecro() : CustomCardModel(0, CardType.Power, CardRarit
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<NecroficationPower>(2m)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<NecroficationPower>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromPower<NecroficationPower>()];
 
     public CardModel Source { get; private set; } = null!;
 

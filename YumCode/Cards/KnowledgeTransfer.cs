@@ -19,7 +19,7 @@ public sealed class KnowledgeTransfer() : CustomCardModel(1, CardType.Skill, Car
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(4)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(CardKeyword.Ethereal), DesignCredit.Gardoomalion];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Gardoomalion, HoverTipFactory.FromKeyword(CardKeyword.Ethereal)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

@@ -42,7 +42,7 @@ public abstract class CastTokenCardModel<TFinal>(int initialCasts)
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new IntVar("N", initialCasts)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<TFinal>(CreateFinalCardUpgraded)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromCard<TFinal>(CreateFinalCardUpgraded)];
 
     private int RemainingCasts => DynamicVars["N"].IntValue;
 

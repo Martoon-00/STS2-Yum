@@ -17,7 +17,7 @@ public sealed class DemonBlood() : CustomCardModel(2, CardType.Power, CardRarity
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/demon_blood.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<TheCallOfBlood>(IsUpgraded)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromCard<TheCallOfBlood>(IsUpgraded)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

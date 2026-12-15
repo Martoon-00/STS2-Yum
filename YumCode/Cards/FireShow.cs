@@ -14,7 +14,7 @@ public sealed class FireShow() : CustomCardModel(2, CardType.Power, CardRarity.R
 {
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/fire_show.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(CardKeyword.Exhaust), DesignCredit.Gardoomalion];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Gardoomalion, HoverTipFactory.FromKeyword(CardKeyword.Exhaust)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

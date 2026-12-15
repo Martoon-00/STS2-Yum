@@ -20,7 +20,7 @@ public sealed class BoneShell() : CustomCardModel(0, CardType.Skill, CardRarity.
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new IntVar("Amount", 1)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<BoneShellPower>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromPower<BoneShellPower>()];
 
     protected override bool IsPlayable => Owner.IsOstyAlive;
 

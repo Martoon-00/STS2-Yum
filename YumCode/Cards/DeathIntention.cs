@@ -1,3 +1,4 @@
+using MegaCrit.Sts2.Core.HoverTips;
 using System.Linq;
 using BaseLib.Abstracts;
 using BaseLib.Utils;
@@ -16,6 +17,8 @@ public sealed class DeathIntention() : CustomCardModel(1, CardType.Skill, CardRa
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/death_intention.png";
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 

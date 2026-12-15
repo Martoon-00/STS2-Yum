@@ -17,7 +17,7 @@ public sealed class TheSquad() : CustomCardModel(1, CardType.Power, CardRarity.R
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/the_squad.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromForge();
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, ..HoverTipFactory.FromForge()];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new ForgeVar(1)];
 

@@ -21,7 +21,7 @@ public sealed class Fever() : CustomCardModel(0, CardType.Skill, CardRarity.Unco
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new IntVar("Multiplier", 3)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<PoisonPower>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromPower<PoisonPower>()];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

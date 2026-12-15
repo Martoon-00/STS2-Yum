@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
@@ -18,6 +19,8 @@ public sealed class Kill() : CustomCardModel(3, CardType.Attack, CardRarity.Rare
     protected override bool ShouldGlowGoldInternal => true;
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/kill.png";
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Innate];
 

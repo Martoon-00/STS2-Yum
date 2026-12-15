@@ -1,3 +1,4 @@
+using MegaCrit.Sts2.Core.HoverTips;
 using System.Linq;
 using BaseLib.Abstracts;
 using BaseLib.Utils;
@@ -17,6 +18,8 @@ namespace Yum.YumCode.Cards;
 public sealed class SustainNecro() : CustomCardModel(3, CardType.Skill, CardRarity.Token, TargetType.Self)
 {
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/sustain_necro.png";
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];
 

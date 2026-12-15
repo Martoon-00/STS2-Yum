@@ -22,7 +22,7 @@ public sealed class Condescension() : CustomCardModel(1, CardType.Skill, CardRar
 
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/condescension.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Finesse>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, HoverTipFactory.FromCard<Finesse>()];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(5m, ValueProp.Move)];
 

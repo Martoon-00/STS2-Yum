@@ -15,7 +15,7 @@ public sealed class SongOfSorrow() : CustomCardModel(0, CardType.Skill, CardRari
 {
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/song_of_sorrow.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [ConjureKeyword.GetHoverTip(this), HoverTipFactory.FromCard<SummoningSong>(IsUpgraded)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, ConjureKeyword.GetHoverTip(this), HoverTipFactory.FromCard<SummoningSong>(IsUpgraded)];
 
     protected override void AddExtraArgsToDescription(LocString description)
     {

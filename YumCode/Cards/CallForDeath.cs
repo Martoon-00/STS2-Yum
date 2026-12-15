@@ -15,7 +15,7 @@ public sealed class CallForDeath() : CustomCardModel(0, CardType.Skill, CardRari
 {
     public override string PortraitPath => $"{MainFile.ResPath}/images/card_portraits/call_for_death.png";
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [ConjureKeyword.GetHoverTip(this), HoverTipFactory.FromCard<DarkExplosion>(IsUpgraded)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [DesignCredit.Martoon, ConjureKeyword.GetHoverTip(this), HoverTipFactory.FromCard<DarkExplosion>(IsUpgraded)];
 
     protected override void AddExtraArgsToDescription(LocString description)
     {

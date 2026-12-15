@@ -18,6 +18,7 @@ public sealed class BoneProtection() : CustomCardModel(0, CardType.Skill, CardRa
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
+        DesignCredit.Martoon,
         ConjureKeyword.GetHoverTip(this),
         HoverTipFactory.FromCard<BoneShell>(IsUpgraded),
         HoverTipFactory.FromPower<BoneShellPower>(),
