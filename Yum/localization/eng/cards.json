@@ -29,7 +29,7 @@
   "YUM-POWER_UNLEASH.description": "Add a [gold]Ethereal[/gold] free copy of [gold]{CardName}[/gold] to all players.",
 
   "YUM-NECROFICATION.title": "Necrofication",
-  "YUM-NECROFICATION.description": "[gold]Necrofy[/gold] another player with his consent. Add {SustainCount:diff()} [gold]{CardName}[/gold] cards with various effects.",
+  "YUM-NECROFICATION.description": "[gold]Necrofy[/gold] another player with his consent. Add {SustainCount:diff()} [gold]{CardName}[/gold] cards with various special effects.",
 
   "YUM-ACCEPT_NECRO.title": "Accept necrofication",
   "YUM-ACCEPT_NECRO.description": "Lose ALL HP. Gain invulnerability for as long as the caster can sustain it.",

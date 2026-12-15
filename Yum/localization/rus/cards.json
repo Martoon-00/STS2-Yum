@@ -29,7 +29,7 @@
   "YUM-POWER_UNLEASH.description": "Добавляет [gold]Эфирную[/gold] бесплатную копию карты [gold]«{CardName}»[/gold] всем игрокам.",
 
   "YUM-NECROFICATION.title": "Некрофикация",
-  "YUM-NECROFICATION.description": "[gold]Некрофицирует[/gold] другого игрока с его согласия. Добавляет {SustainCount:diff()} карты [gold]«{CardName}»[/gold] с разными эффектами.",
+  "YUM-NECROFICATION.description": "[gold]Некрофицирует[/gold] другого игрока с его согласия. Добавляет {SustainCount:diff()} карты [gold]«{CardName}»[/gold] с разными особыми эффектами.",
 
   "YUM-ACCEPT_NECRO.title": "Принять некрофикацию",
   "YUM-ACCEPT_NECRO.description": "Потеряйте ВСЁ ОЗ. Получите неуязвимость на время пока кастер сможет её поддерживать.",
