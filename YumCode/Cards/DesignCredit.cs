@@ -7,9 +7,12 @@ namespace Yum.YumCode.Cards;
 // over time as more borrowed/co-designed cards get added - add a new static property per designer.
 // Designer nicknames are always given in English/Latin script regardless of language, so a single
 // shared localization entry (with a {Designer} placeholder) covers every designer.
+// List the credit first in ExtraHoverTips: the game appends keyword tips after them, so only the first
+// position is consistent across cards.
 public static class DesignCredit
 {
     public static IHoverTip Gardoomalion { get; } = For("Gardoomalion");
+    public static IHoverTip Toster { get; } = For("07.Toster");
 
     private static IHoverTip For(string designerName)
     {

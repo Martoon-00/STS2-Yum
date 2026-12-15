@@ -88,5 +88,11 @@
   "YUM-TAINT.title": "Taint",
   "YUM-TAINT.description": "[gold]Enchant[/gold] all [gold]Shivs[/gold] in your [gold]Hand[/gold] with {PoisonPower:diff()} [gold]Poison[/gold].",
 
+  "YUM-SHUFFLE.title": "Shuffle",
+  "YUM-SHUFFLE.description": "Choose 1 of 3 random cards from another player's character to add into your [gold]Hand[/gold]{IfUpgraded:show:, do this twice|}.",
+
+  "YUM-REPRESSION.title": "Repression",
+  "YUM-REPRESSION.description": "Apply {WeakPower:diff()} [gold]Weak[/gold].\nGain [gold]Dexterity[/gold] equal to half the enemy's [gold]Weak[/gold].{IsTargeting:\n(Gain {DexterityGain:diff()} [gold]Dexterity[/gold])|}",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

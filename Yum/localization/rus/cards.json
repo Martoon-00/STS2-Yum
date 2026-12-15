@@ -88,5 +88,11 @@
   "YUM-TAINT.title": "Пропитать",
   "YUM-TAINT.description": "Зачаровывает все [gold]«Заточки»[/gold] в [gold]руке[/gold] на {PoisonPower:diff()} [gold]яда[/gold].",
 
+  "YUM-SHUFFLE.title": "Шафл",
+  "YUM-SHUFFLE.description": "Добавляет в [gold]руку[/gold] 1 из 3 случайных карт персонажа другого игрока на выбор{IfUpgraded:show:, срабатывает 2 раза|}.",
+
+  "YUM-REPRESSION.title": "Гнёт",
+  "YUM-REPRESSION.description": "Накладывает {WeakPower:diff()} [gold]слабости[/gold].\nДает [gold]ловкость[/gold], равную половине [gold]слабости[/gold] врага.{IsTargeting:\n(Дает {DexterityGain:diff()} [gold]ловкости[/gold])|}",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }
