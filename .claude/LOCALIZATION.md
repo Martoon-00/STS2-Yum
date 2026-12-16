@@ -54,4 +54,4 @@ So both pieces are required for a mechanic keyword to look and behave correctly:
   with the same `"<KEY>.title"` / `"<KEY>.description"` shape.
 - A mod only needs its own `static_hover_tips.json` / `card_keywords.json` if it's introducing a
   brand-new keyword the base game doesn't have, or overriding/retranslating an existing one. This
-  mod doesn't currently have either file since it only reuses existing base-game keywords (Forge).
+  mod's own keywords, such as Conjure, are in `Yum/localization/{eng,rus}/static_hover_tips.json`.

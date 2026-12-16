@@ -1,7 +1,7 @@
 <Project>
     <!--
-      Fills Sts2Path and Sts2DataDir when not set (e.g. no local.props).
-      Override via local.props or MSBuild /p:Sts2Path=...
+      Fills Sts2Path and Sts2DataDir when not set (e.g. no Directory.Build.props).
+      Override via Directory.Build.props or MSBuild /p:Sts2Path=...
     -->
     <!-- OS Detection -->
     <PropertyGroup>

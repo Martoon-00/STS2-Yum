@@ -1,9 +1,10 @@
 # Read access
 
 Reading (not writing) is pre-authorized, without asking first, across:
-- this repo (`mod1`)
+- this repo
 - `../spire-codex` (base-game reference, see below)
-- `../STS2-Buu` (sibling mod, useful for comparing conventions)
+- `../STS2-Buu` (https://github.com/harsh2204/STS2-Buu, another mod, useful for comparing
+  conventions; optional, do without it if it's missing)
 - `~/.nuget/packages` (NuGet cache, incl. `alchyr.sts2.baselib`/`alchyr.sts2.modanalyzers`)
 - `decompiled-deps/` (gitignored, this repo — decompiled source for third-party/SDK
   DLLs that ship compiled-only and aren't covered by `../spire-codex`: `BaseLib`
@@ -14,9 +15,12 @@ Reading (not writing) is pre-authorized, without asking first, across:
   extend it. Check here before reasoning about *how* a `{Var:formatter:...}` string
   actually gets evaluated, or what a BaseLib/`CustomCardModel` helper actually does —
   don't guess at SDK/formatter internals from usage patterns alone when the real
-  source is sitting right there.
+  source is sitting right there. If the folder is missing and you need it, ask the user, then
+  recreate it with `ilspycmd`: `BaseLib.dll` and `Sts2ModAnalyzers.dll` are in the NuGet
+  packages above, `SmartFormat*.dll` in the game's data folder (`Sts2DataDir` in
+  `Sts2PathDiscovery.props`).
 
-Writes should still stay scoped to `mod1` unless explicitly asked otherwise.
+Writes should still stay scoped to this repo unless explicitly asked otherwise.
 
 # Base-game reference: `../spire-codex`
 
@@ -39,14 +43,65 @@ Once they agree, follow "Extracting Game Files" in its `README.md`. It needs GDR
 The extraction can lag behind the installed game. If the build disagrees with it, tell the user
 it may need regenerating.
 
+# Build setup
+
+When the user asks to set up the build, or a build fails because setup is missing, do these steps
+for them. Ask before installing anything.
+
+1. Check for the [.NET 9 SDK](https://dotnet.microsoft.com/download) and for one of these engines:
+   - [MegaDot](https://megadot.megacrit.com/), the game developer's Godot build. Its `--version`
+     should match the version string inside the game's executable, which looks like
+     `4.x.y.m.N.mono.custom_build` (search the binary for `mono.custom_build`).
+   - [Godot](https://godotengine.org/download/archive/), .NET edition, of the version given by
+     `Godot.NET.Sdk/<version>` in the first line of `Yum.csproj`.
+2. Create `Directory.Build.props` (gitignored) in the repo root. `Sts2Path` is only needed if the
+   game isn't in the default Steam folder, see `Sts2PathDiscovery.props`:
+
+   ```xml
+   <Project>
+       <PropertyGroup>
+           <GodotPath>/path/to/godot</GodotPath>
+           <Sts2Path>/path/to/Slay the Spire 2</Sts2Path>
+       </PropertyGroup>
+   </Project>
+   ```
+
+`dotnet publish` then builds the mod and installs it, including images and texts, into the game's
+`mods` folder. `dotnet publish` also imports new images, so Godot doesn't need to be run
+separately. The first run in a fresh clone may fail with `Failed to load project assembly`; run it
+again.
+
+# Adding a card
+
+Every added card needs all of these settled before you write its code:
+
+- name, in both English and Russian
+- character (or colorless)
+- cost
+- type
+- rarity
+- effect
+- upgrade
+- designer, credited on the card through `DesignCredit` (for a new designer, add a property there)
+
+If the user leaves any of them out, don't fill the gap silently: ask, suggesting a sensible value
+where you can, and agree on it with them. Also tell them if a base-game card already has the same
+effect or a similar name.
+
+The card also needs its images: a portrait, plus an icon for each new power it introduces. If the
+user didn't supply them, start helping with the image-generation prompt for each, beginning with
+the theme alternatives, as described in "Art style for generated images" below. Missing images
+don't have to hold up the code: point `PortraitPath` at the future file, and the card shows up
+without a picture. The card isn't finished until they are in place.
+
 # Card portrait image size
 
 Card portraits should use a **25:19 aspect ratio** (width:height), e.g. 1000x760,
 500x380, 1438x1093 — all equivalent. This ratio comes from the base game's native
 card portraits (`../spire-codex`, `card_portraits/*/*.png`, predominantly 1000x760)
 and holds in `../STS2-Buu` too (500x380, exactly half-scale). Raw pixel dimensions
-differ between those two repos and within `mod1` itself (existing files here range
-from ~100px to ~1440px wide) — don't treat any single file's size in `mod1` as the
+differ between those two repos and within this repo itself (existing files here range
+from ~100px to ~1440px wide) — don't treat any single file's size here as the
 mandated standard, only the aspect ratio is the actual convention. When resizing/
 generating art, preserve 25:19; picking an absolute resolution within that ratio is
 a free choice unless told otherwise.
@@ -118,6 +173,10 @@ Make the prompt stand out from the commentary: its own heading, horizontal rules
 the whole text in a single code block. Keep notes short and outside the block.
 
 # Card localization
+
+Read `.claude/LOCALIZATION.md` before writing card or power text: it covers highlighting and
+keyword tooltips. Localization keys are `YUM-` plus the class name in upper snake case, e.g.
+`YUM-HEAVY_WOUNDS.title` for `HeavyWounds`.
 
 Whenever card code is added or edited (e.g. `YumCode/Cards/*.cs`), also update the
 matching entries in localization for both languages: `Yum/localization/eng/cards.json`
