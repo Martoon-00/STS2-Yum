@@ -2,7 +2,7 @@
 
 Reading (not writing) is pre-authorized, without asking first, across:
 - this repo (`mod1`)
-- `../spire-codex` (decompiled/extracted base-game source and localization — the reference for game mechanics, keyword/tooltip conventions, etc.)
+- `../spire-codex` (base-game reference, see below)
 - `../STS2-Buu` (sibling mod, useful for comparing conventions)
 - `~/.nuget/packages` (NuGet cache, incl. `alchyr.sts2.baselib`/`alchyr.sts2.modanalyzers`)
 - `decompiled-deps/` (gitignored, this repo — decompiled source for third-party/SDK
@@ -17,6 +17,27 @@ Reading (not writing) is pre-authorized, without asking first, across:
   source is sitting right there.
 
 Writes should still stay scoped to `mod1` unless explicitly asked otherwise.
+
+# Base-game reference: `../spire-codex`
+
+Look things up here before writing from memory or guessing. Everything below is under
+`../spire-codex/extraction/`:
+
+| Need | Where |
+|---|---|
+| Existing game code: how a card, power, command or hook works | `decompiled/` |
+| Card, power and tooltip wording, in every language | `raw/localization/<lang>/` |
+| Card portraits | `raw/images/packed/card_portraits/` |
+| Other images, such as icons | `raw/images/` |
+
+`extraction/` is generated from the local game install and is not in that repo's git, so a
+fresh clone lacks it. If `../spire-codex` or its `extraction/` is missing, ask the user before
+cloning https://github.com/ptrlrd/spire-codex next to this repo or running the extraction.
+Once they agree, follow "Extracting Game Files" in its `README.md`. It needs GDRE Tools and
+`ilspycmd`; ask before installing them.
+
+The extraction can lag behind the installed game. If the build disagrees with it, tell the user
+it may need regenerating.
 
 # Card portrait image size
 
