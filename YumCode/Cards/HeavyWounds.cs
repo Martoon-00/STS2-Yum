@@ -19,18 +19,18 @@ public sealed class HeavyWounds() : CustomCardModel(1, CardType.Power, CardRarit
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
         [DesignCredit.Martoon, HoverTipFactory.FromCard<SovereignBlade>(), .. HoverTipFactory.FromForge()];
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("DamageIncrease", 30m), new ForgeVar(2)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("DamageIncrease", 25m), new ForgeVar(2)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await CreatureCmd.TriggerAnim(Owner.Creature, "PowerUp", Owner.Character.PowerUpAnimDelay);
         await ForgeCmd.Forge(DynamicVars.Forge.BaseValue, Owner, this);
-        await PowerCmd.Apply<SharpBladePower>(choiceContext, Owner.Creature, DynamicVars["DamageIncrease"].BaseValue / 10m, Owner.Creature, this);
+        await PowerCmd.Apply<SharpBladePower>(choiceContext, Owner.Creature, DynamicVars["DamageIncrease"].BaseValue, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars["DamageIncrease"].UpgradeValueBy(10m);
+        DynamicVars["DamageIncrease"].UpgradeValueBy(25m);
         DynamicVars.Forge.UpgradeValueBy(1m);
     }
 }

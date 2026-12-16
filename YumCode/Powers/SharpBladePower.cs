@@ -30,6 +30,6 @@ public sealed class SharpBladePower : CustomPowerModel
         }
 
         (await PowerCmd.Apply<HeavyWoundsDebuffPower>(choiceContext, target, 2m, Owner, cardSource))
-            ?.SetDamageIncrease(Amount * 10m);
+            ?.SetDamageIncrease(Amount);
     }
 }

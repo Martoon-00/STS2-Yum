@@ -21,7 +21,7 @@
 
   "YUM-SHARP_BLADE_POWER.title": "Острый клинок",
   "YUM-SHARP_BLADE_POWER.description": "Враги, поражённые [gold]«Клинком монарха»[/gold], получают больше урона от атак на 2 хода.",
-  "YUM-SHARP_BLADE_POWER.smartDescription": "Враги, поражённые [gold]«Клинком монарха»[/gold], получают на [blue]{Amount}0%[/blue] больше урона от атак в течении 2 ходов.",
+  "YUM-SHARP_BLADE_POWER.smartDescription": "Враги, поражённые [gold]«Клинком монарха»[/gold], получают на [blue]{Amount}%[/blue] больше урона от атак в течении 2 ходов.",
   "YUM-SHARP_BLADE_POWER.sovereignBladeSuffix": "\n[gold]«Тяжёлые ранения»[/gold] [blue]{DamageIncrease}%[/blue].",
 
   "YUM-HEAVY_WOUNDS_DEBUFF_POWER.title": "Тяжёлые ранения",

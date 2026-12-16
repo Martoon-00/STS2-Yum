@@ -29,7 +29,7 @@ public partial class MainFile : Node
             if (card is SovereignBlade && card.Owner != null && card.Owner.Creature.HasPower<SharpBladePower>())
             {
                 LocString suffix = new("powers", "YUM-SHARP_BLADE_POWER.sovereignBladeSuffix");
-                suffix.Add("DamageIncrease", card.Owner.Creature.GetPowerAmount<SharpBladePower>() * 10m);
+                suffix.Add("DamageIncrease", card.Owner.Creature.GetPowerAmount<SharpBladePower>());
                 description += suffix.GetFormattedText();
             }
         };
