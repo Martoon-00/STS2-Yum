@@ -97,5 +97,8 @@
   "YUM-THIRD_HAND.title": "Третья рука",
   "YUM-THIRD_HAND.description": "Повышает максимальный размер [gold]руки[/gold] на {ThirdHandPower:diff()}.",
 
+  "YUM-ACCOLADE.title": "Посвящение",
+  "YUM-ACCOLADE.description": "[gold]Сжигает[/gold] ВСЕ ваши карты со «слугой» в названии.\nДобавляет в [gold]руку[/gold] [gold]«Клинок монарха»[/gold], который наносит на {DamagePerMinion:diff()} урона больше за каждую [gold]сожженную[/gold] карту.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }
