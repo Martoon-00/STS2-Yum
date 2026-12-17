@@ -41,8 +41,8 @@
   "YUM-CONDESCENSION_POWER.smartDescription": "В начале следующего хода добавляет [gold]«Изящность»[/gold] в [gold]руку[/gold].",
 
   "YUM-FIRE_SHOW_POWER.title": "Фаер-шоу",
-  "YUM-FIRE_SHOW_POWER.description": "Разыграйте первую [gold]сожжённую[/gold] за ход Атаку или Навык.",
-  "YUM-FIRE_SHOW_POWER.smartDescription": "{Amount:plural(ru):Разыграйте первую [gold]сожжённую[/gold] за ход Атаку или Навык.|Разыграйте первые [blue]{}[/blue] карты из [gold]сожжённых[/gold] за ход Атак и Навыков.|Разыграйте первые [blue]{}[/blue] карт из [gold]сожжённых[/gold] за ход Атак и Навыков.}",
+  "YUM-FIRE_SHOW_POWER.description": "Разыграйте первую карту, [gold]сожжённую[/gold] за ход.",
+  "YUM-FIRE_SHOW_POWER.smartDescription": "{Amount:plural(ru):Разыграйте первую карту, [gold]сожжённую[/gold] за ход.|Разыграйте первые [blue]{}[/blue] карты, [gold]сожжённые[/gold] за ход.|Разыграйте первые [blue]{}[/blue] карт, [gold]сожжённых[/gold] за ход.}",
 
   "YUM-KNOWLEDGE_TRANSFER_POWER.title": "Передача знаний",
   "YUM-KNOWLEDGE_TRANSFER_POWER.description": "В начале следующего хода выберите одну из нескольких карт с верха [gold]стопки добора[/gold] другого игрока и получите её [gold]эфирную[/gold] копию.",
@@ -51,7 +51,7 @@
 
   "YUM-THRUST_POWER.title": "Порыв",
   "YUM-THRUST_POWER.description": "Каждая следующая разыгранная в этом ходу [gold]«Заточка»[/gold] наносит больше урона.",
-  "YUM-THRUST_POWER.smartDescription": "Каждая следующая разыгранная в этом ходу [gold]«Заточка»[/gold] наносит на [blue]{Amount}[/blue] урона больше.",
+  "YUM-THRUST_POWER.smartDescription": "Каждая следующая разыгранная в этом ходу [gold]«Заточка»[/gold] наносит на [blue]{Amount}[/blue] урона больше.\nСледующая [gold]«Заточка»[/gold] нанесет на [blue]{Bonus}[/blue] урона больше.",
 
   "YUM-THIRD_HAND_POWER.title": "Третья рука",
   "YUM-THIRD_HAND_POWER.description": "Максимальный размер [gold]руки[/gold] повышен.",

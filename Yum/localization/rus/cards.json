@@ -77,7 +77,7 @@
   "YUM-FEVER.description": "Накладывает {Multiplier:diff()} [gold]яда[/gold] за каждую [gold]слабость[/gold] на враге.",
 
   "YUM-FIRE_SHOW.title": "Фаер-шоу",
-  "YUM-FIRE_SHOW.description": "Разыграйте первую [gold]сожжённую[/gold] за ход Атаку или Навык.",
+  "YUM-FIRE_SHOW.description": "Разыграйте первую карту, [gold]сожжённую[/gold] за ход.",
 
   "YUM-KNOWLEDGE_TRANSFER.title": "Передача знаний",
   "YUM-KNOWLEDGE_TRANSFER.description": "В начале следующего хода другой игрок выбирает карту из {Cards:diff()} верхних карт вашей [gold]стопки добора[/gold] и получает её [gold]эфирную[/gold] копию.",

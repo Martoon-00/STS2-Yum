@@ -1,4 +1,5 @@
 using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -10,7 +11,8 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace Yum.YumCode.Powers;
 
-public sealed class FireShowPower : CustomPowerModel
+/// Amount is the number of replays per turn; the second number on the icon is how many of them are used up.
+public sealed class FireShowPower : CustomPowerModel, IHasSecondAmount
 {
     private class Data
     {
@@ -37,11 +39,14 @@ public sealed class FireShowPower : CustomPowerModel
         return new Data();
     }
 
+    public string GetSecondAmount() => GetInternalData<Data>().triggersThisTurn.ToString();
+
     public override Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
     {
         if (player == Owner.Player)
         {
             GetInternalData<Data>().triggersThisTurn = 0;
+            this.InvokeSecondAmountChanged();
         }
 
         return Task.CompletedTask;
@@ -50,9 +55,8 @@ public sealed class FireShowPower : CustomPowerModel
     public override async Task AfterCardExhausted(PlayerChoiceContext choiceContext, CardModel card, bool causedByEthereal)
     {
         Data data = GetInternalData<Data>();
-        if (causedByEthereal
-            || card.Owner.Creature != Owner
-            || card.Type is not (CardType.Attack or CardType.Skill)
+        if (card.Owner.Creature != Owner
+            || card.Keywords.Contains(CardKeyword.Unplayable)
             || data.replaying.Contains(card)
             || data.triggersThisTurn >= Amount)
         {
@@ -60,6 +64,7 @@ public sealed class FireShowPower : CustomPowerModel
         }
 
         data.triggersThisTurn++;
+        this.InvokeSecondAmountChanged();
         await Replay(choiceContext, card);
     }
 

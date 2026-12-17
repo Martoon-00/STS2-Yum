@@ -1,4 +1,5 @@
 using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -11,7 +12,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Yum.YumCode.Powers;
 
-public sealed class HeavyWoundsDebuffPower : CustomPowerModel
+public sealed class HeavyWoundsDebuffPower : CustomPowerModel, IHasSecondAmount
 {
     public override string CustomPackedIconPath => $"{MainFile.ResPath}/images/powers/heavy_wounds_debuff_power.png";
     public override string CustomBigIconPath => $"{MainFile.ResPath}/images/powers/heavy_wounds_debuff_power.png";
@@ -28,6 +29,14 @@ public sealed class HeavyWoundsDebuffPower : CustomPowerModel
     {
         AssertMutable();
         DynamicVars["DamageIncrease"].BaseValue = percent;
+        this.InvokeSecondAmountChanged();
+    }
+
+    public string GetSecondAmount()
+    {
+        int percent = DynamicVars["DamageIncrease"].IntValue;
+        // The icon appears slightly before the percentage is set, and shouldn't flash "0%" meanwhile.
+        return percent == 0 ? string.Empty : $"{percent}%";
     }
 
     public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)

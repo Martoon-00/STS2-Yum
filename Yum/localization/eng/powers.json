@@ -41,8 +41,8 @@
   "YUM-CONDESCENSION_POWER.smartDescription": "Next turn, add [gold]Finesse[/gold] into your [gold]Hand[/gold].",
 
   "YUM-FIRE_SHOW_POWER.title": "Fire show",
-  "YUM-FIRE_SHOW_POWER.description": "The first Attack or Skill [gold]Exhausted[/gold] each turn is played again.",
-  "YUM-FIRE_SHOW_POWER.smartDescription": "{Amount:plural:The first Attack or Skill [gold]Exhausted[/gold] each turn is played again.|The first [blue]{}[/blue] Attacks or Skills [gold]Exhausted[/gold] each turn are played again.}",
+  "YUM-FIRE_SHOW_POWER.description": "The first card [gold]Exhausted[/gold] each turn is played again.",
+  "YUM-FIRE_SHOW_POWER.smartDescription": "{Amount:plural:The first card [gold]Exhausted[/gold] each turn is played again.|The first [blue]{}[/blue] cards [gold]Exhausted[/gold] each turn are played again.}",
 
   "YUM-KNOWLEDGE_TRANSFER_POWER.title": "Knowledge transfer",
   "YUM-KNOWLEDGE_TRANSFER_POWER.description": "At the start of next turn, choose one of several cards from the top of another player's [gold]Draw Pile[/gold] and get an [gold]Ethereal[/gold] copy of it.",
@@ -51,7 +51,7 @@
 
   "YUM-THRUST_POWER.title": "Thrust",
   "YUM-THRUST_POWER.description": "Each subsequent [gold]Shiv[/gold] played this turn deals more damage.",
-  "YUM-THRUST_POWER.smartDescription": "Each subsequent [gold]Shiv[/gold] played this turn deals [blue]{Amount}[/blue] more damage.",
+  "YUM-THRUST_POWER.smartDescription": "Each subsequent [gold]Shiv[/gold] played this turn deals [blue]{Amount}[/blue] more damage.\nThe next [gold]Shiv[/gold] deals [blue]{Bonus}[/blue] more damage.",
 
   "YUM-THIRD_HAND_POWER.title": "Third hand",
   "YUM-THIRD_HAND_POWER.description": "Your maximum [gold]Hand[/gold] size is increased.",

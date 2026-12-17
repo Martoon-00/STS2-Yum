@@ -1,4 +1,5 @@
 using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -14,7 +15,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace Yum.YumCode.Powers;
 
 /// Amount is how much the bonus grows per Shiv played; Bonus is what the next Shiv gets.
-public sealed class ThrustPower : CustomPowerModel
+public sealed class ThrustPower : CustomPowerModel, IHasSecondAmount
 {
     public override string CustomPackedIconPath => $"{MainFile.ResPath}/images/powers/thrust_power.png";
     public override string CustomBigIconPath => CustomPackedIconPath;
@@ -26,6 +27,8 @@ public sealed class ThrustPower : CustomPowerModel
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Bonus", 0m)];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Shiv>()];
+
+    public string GetSecondAmount() => DynamicVars["Bonus"].IntValue.ToString();
 
     public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? card, CardPlay? cardPlay)
     {
@@ -47,6 +50,7 @@ public sealed class ThrustPower : CustomPowerModel
 
         Flash();
         DynamicVars["Bonus"].BaseValue += Amount;
+        this.InvokeSecondAmountChanged();
         return Task.CompletedTask;
     }
 
