@@ -53,5 +53,9 @@
   "YUM-THRUST_POWER.description": "Каждая следующая разыгранная в этом ходу [gold]«Заточка»[/gold] наносит больше урона.",
   "YUM-THRUST_POWER.smartDescription": "Каждая следующая разыгранная в этом ходу [gold]«Заточка»[/gold] наносит на [blue]{Amount}[/blue] урона больше.",
 
+  "YUM-THIRD_HAND_POWER.title": "Третья рука",
+  "YUM-THIRD_HAND_POWER.description": "Максимальный размер [gold]руки[/gold] повышен.",
+  "YUM-THIRD_HAND_POWER.smartDescription": "Максимальный размер [gold]руки[/gold] повышен на [blue]{Amount}[/blue].",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

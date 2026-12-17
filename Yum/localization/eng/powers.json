@@ -53,5 +53,9 @@
   "YUM-THRUST_POWER.description": "Each subsequent [gold]Shiv[/gold] played this turn deals more damage.",
   "YUM-THRUST_POWER.smartDescription": "Each subsequent [gold]Shiv[/gold] played this turn deals [blue]{Amount}[/blue] more damage.",
 
+  "YUM-THIRD_HAND_POWER.title": "Third hand",
+  "YUM-THIRD_HAND_POWER.description": "Your maximum [gold]Hand[/gold] size is increased.",
+  "YUM-THIRD_HAND_POWER.smartDescription": "Your maximum [gold]Hand[/gold] size is increased by [blue]{Amount}[/blue].",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }

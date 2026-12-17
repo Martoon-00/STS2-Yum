@@ -14,6 +14,7 @@ public static class DesignCredit
     public static IHoverTip Martoon { get; } = For("Martoon");
     public static IHoverTip Gardoomalion { get; } = For("Gardoomalion");
     public static IHoverTip Toster { get; } = For("07.Toster");
+    public static IHoverTip Timus { get; } = For("Timus");
 
     // Cached like the credits themselves, so it keeps matching their title if the language changes mid-session.
     public static string Title { get; } = TitleLoc.GetFormattedText();

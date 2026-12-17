@@ -94,5 +94,8 @@
   "YUM-REPRESSION.title": "Гнёт",
   "YUM-REPRESSION.description": "Накладывает {WeakPower:diff()} [gold]слабости[/gold].\nДает [gold]ловкость[/gold], равную половине [gold]слабости[/gold] врага.{IsTargeting:\n(Дает {DexterityGain:diff()} [gold]ловкости[/gold])|}",
 
+  "YUM-THIRD_HAND.title": "Третья рука",
+  "YUM-THIRD_HAND.description": "Повышает максимальный размер [gold]руки[/gold] на {ThirdHandPower:diff()}.",
+
   "ZZZ_TRAILING_COMMA_ANCHOR": "Unused. Keeps a trailing comma after the real last entry so new entries can be appended without touching this line."
 }
